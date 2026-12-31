@@ -11,6 +11,12 @@ bad=re.compile(rb'(?<![A-Za-z0-9+/])(?:AIza[\w-]{34,}|GOCSPX-[\w-]{19,}|gh[pousr
 blocked=[]
 for name in paths:
     file=PurePosixPath(name)
+    if file.name == 'pyvenv.cfg' or any(
+        part.lower() in {'.venv', 'venv', 'env', 'site-packages'} or part.startswith('.venv-')
+        for part in file.parts[:-1]
+    ):
+        blocked.append(name)
+        continue
     if name.startswith(('backend/premium/','backend/var/','backend/vendor/','frontend/dist/','mobile/build/','deploy/secrets/')) or '.local.' in name or (file.name.startswith('.env') and name!='.env.example') or file.suffix.lower() in {'.log','.zip','.gz','.tar','.bak','.pem','.key','.sqlite','.dump','.ipa','.apk','.phar','.jsonl'}:
         blocked.append(name)
         continue

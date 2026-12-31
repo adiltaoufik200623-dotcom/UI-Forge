@@ -41,7 +41,13 @@ client_secret*.json
 !database/schema-current.sql
 **/__pycache__/
 *.py[cod]
+# Python virtual environments
 .venv/
+.venv-*/
+venv/
+env/
+ENV/
+site-packages/
 *.zip
 *.dump
 *.sql.bz2
