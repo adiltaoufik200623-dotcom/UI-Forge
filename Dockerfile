@@ -21,7 +21,7 @@ COPY mobile/ mobile/
 COPY --from=web /app/frontend/dist frontend/dist
 COPY --from=web /app/backend/var/studio /opt/studio
 COPY deploy/entrypoint.sh /opt/start
-RUN test -s mobile/build/web/main.dart.js && mkdir -p backend/var && chown www-data:www-data backend/var && chmod 700 backend/var
+RUN test -s mobile/build/web/main.dart.js && mkdir -p backend/var/studio backend/var/testing && chown -R www-data:www-data backend/var && chmod 700 backend/var backend/var/*
 USER www-data
 ENTRYPOINT ["sh","/opt/start"]
 CMD ["php","-S","0.0.0.0:3000","-t","frontend/dist","backend/router.php"]

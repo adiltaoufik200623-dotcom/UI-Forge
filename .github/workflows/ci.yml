@@ -56,8 +56,12 @@ jobs:
         run: |
           python tests/mobile-build.py
           export DB_PASSWORD="$(openssl rand -hex 24)"
-          docker compose up --build --wait --wait-timeout 180
+          echo "::add-mask::$DB_PASSWORD"
           trap 'docker compose down' EXIT
+          if ! docker compose up --build --wait --wait-timeout 180; then
+            docker compose logs --tail 25 app
+            exit 1
+          fi
           curl -fsS http://127.0.0.1:3097/api/site >/dev/null
           node tests/routes.mjs
           (cd frontend && TEST_URL=http://127.0.0.1:3097/ node tests/smoke.mjs)
