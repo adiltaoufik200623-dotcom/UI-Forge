@@ -8,7 +8,13 @@ UI Forge is a software engineering project for finding, adapting and exporting i
 
 [Installation](#run-the-public-edition) · [Screenshots](#screenshots) · [ML results](#search-quality) · [Deployment](deploy/README.md) · [Credits](NOTICES.md)
 
-**Demo status** — Local demo available. There is no verified public server yet. The following links open the local stack after installation.
+## Live demo
+
+[Website](https://uiforge.belgiumcentral.cloudapp.azure.com/) · [Flutter Web](https://uiforge.belgiumcentral.cloudapp.azure.com/mobile/) · [UI Forge Agent](https://uiforge.belgiumcentral.cloudapp.azure.com/studio) · [Web administration](https://uiforge.belgiumcentral.cloudapp.azure.com/admin) · [Mobile administration](https://uiforge.belgiumcentral.cloudapp.azure.com/mobile/?admin=1)
+
+This student demonstration runs on Azure while credits last. The public gallery is available without an account. Studio and mobile require sign-in. Administrative access is restricted to a verified owner. Sign-in integrations and email delivery are being commissioned. Live payments are disabled. Use the local edition for tests with fictional data.
+
+**Local links after installation**
 
 [Web](http://127.0.0.1:3097/) · [Mobile](http://127.0.0.1:3097/mobile/) · [UI Forge Agent](http://127.0.0.1:3097/studio) · [Admin](http://127.0.0.1:3097/admin) · [Mobile admin](http://127.0.0.1:3097/mobile/?admin=1)
 
