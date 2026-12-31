@@ -2,7 +2,7 @@
 
 ## Manual isolated demo
 
-Use PHP 8.3+ with PDO MySQL, curl, GD with WebP, mbstring, XMLWriter, sodium and ZIP, Composer 2, MySQL 8, Node 22, Flutter 3.24.4 and Python 3.12. Run from the root. Use an empty disposable MySQL instance with a database named ui_forge_test and a dedicated user with schema rights on that database only. Supply DB_USER and DB_PASSWORD in your terminal using a secret manager. Use a private MySQL client configuration for the import.
+Use PHP 8.3+ with PDO MySQL, curl, GD with WebP, mbstring, XMLWriter, sodium and ZIP, Composer 2, MySQL 8, Node 22, Flutter 3.24.4 and Python 3.12. Run from the root. Use an empty disposable MySQL instance with a database created with `CREATE DATABASE ui_forge_test CHARACTER SET utf8mb4 COLLATE utf8mb4_bin` and a dedicated user with schema rights on that database only. Supply DB_USER and DB_PASSWORD in your terminal using a secret manager. Use a private MySQL client configuration for the import.
 
 ```sh
 export APP_ENV=testing APP_URL=http://127.0.0.1:3097
