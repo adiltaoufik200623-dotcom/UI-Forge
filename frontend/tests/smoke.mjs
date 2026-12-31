@@ -22,6 +22,7 @@ const launch = (webgl = true) =>
 async function open(browser, width, height, reducedMotion = "reduce") {
   const page = await browser.newPage({
     viewport: { width, height },
+    permissions: ["clipboard-write"],
     reducedMotion,
   });
   page.setDefaultTimeout(15000);

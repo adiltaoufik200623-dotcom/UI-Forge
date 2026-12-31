@@ -45,7 +45,6 @@ jobs:
           npm run build
           npx playwright install --with-deps chromium
           node tests/accounts.mjs
-          node tests/smoke.mjs
       - name: Flutter
         working-directory: mobile
         run: |
@@ -61,3 +60,4 @@ jobs:
           trap 'docker compose down' EXIT
           curl -fsS http://127.0.0.1:3097/api/site >/dev/null
           node tests/routes.mjs
+          (cd frontend && TEST_URL=http://127.0.0.1:3097/ node tests/smoke.mjs)
