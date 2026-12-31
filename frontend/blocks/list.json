@@ -1,0 +1,589 @@
+[
+  {
+    "block": "escapes",
+    "name": "Alpine escapes",
+    "type": "Cards",
+    "bg": "#d7e1dd",
+    "ref": "carousel",
+    "summary": "Construis un carrousel de séjours en montagne, avec navigation par glissement, flèches et points. Affiche la destination et le prix de chaque séjour. Garde les favoris indépendants.",
+    "assets": {
+      "alps": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e",
+      "lake": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1",
+      "cabin": "https://images.unsplash.com/photo-1510798831971-661eb04b3739"
+    }
+  },
+  {
+    "block": "spectrum",
+    "name": "Spectrum player",
+    "type": "Media",
+    "bg": "radial-gradient(ellipse at 76% 18%, #924552,transparent 65%),linear-gradient(120deg,#202042,#332361)",
+    "ref": "slider",
+    "summary": "Crée un lecteur audio sombre. Synthétise trois boucles musicales locales via Web Audio. Ajoute lecture, pause, piste suivante, piste précédente, sourdine et une barre de recherche accessible.",
+    "assets": {
+      "night": "https://images.unsplash.com/photo-1519681393784-d120267933ba",
+      "tokyo": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf",
+      "concert": "https://images.unsplash.com/photo-1506157786151-b8491531f063"
+    }
+  },
+  {
+    "block": "stride",
+    "name": "Stride product",
+    "type": "Cards",
+    "bg": "#f4dfdc",
+    "ref": "radio-group",
+    "summary": "Dessine une fiche de baskets avec photo, sélecteur de pointure EU au clavier, taille indisponible et panier local. Permets de retirer la pointure sélectionnée du panier.",
+    "assets": {
+      "sneaker": "https://images.unsplash.com/photo-1542291026-7eec264c27ff"
+    }
+  },
+  {
+    "block": "inbox",
+    "name": "Studio inbox",
+    "type": "Navigation",
+    "bg": "#e1e5f8",
+    "ref": "tabs",
+    "summary": "Propose un centre de notifications en onglets Toutes et Non lues. Synchronise le compteur avec les actions individuelles et la lecture groupée. Prévois un état vide.",
+    "assets": {
+      "woman": "https://images.unsplash.com/photo-1494790108377-be9c29b29330",
+      "guy": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e",
+      "girl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb"
+    }
+  },
+  {
+    "block": "dates",
+    "name": "Stay calendar",
+    "type": "Forms",
+    "bg": "#f3e9d9",
+    "ref": "calendar",
+    "summary": "Crée un calendrier de réservation à plage de dates, sans dates passées. Calcule le nombre de nuits et le prix en DH même pendant un changement d’heure, avec réinitialisation.",
+    "assets": {}
+  },
+  {
+    "block": "billing",
+    "name": "Billing switch",
+    "type": "Buttons",
+    "bg": "linear-gradient(135deg,#e5f0d9,#bfd7ac)",
+    "ref": "switch",
+    "summary": "Développe une carte Premium avec un interrupteur mensuel ou annuel. Calcule une remise de 20 % pour l’année, le prix mensuel équivalent et le total facturé. Affiche un récapitulatif sans paiement.",
+    "assets": {}
+  },
+  {
+    "block": "verify",
+    "name": "One-time code",
+    "type": "Forms",
+    "bg": "#eff0f4",
+    "ref": "input-otp",
+    "summary": "Réalise une saisie de code à six chiffres en deux groupes, avec collage, erreur, succès et génération d’un nouveau code. Étiquette clairement la simulation locale.",
+    "assets": {}
+  },
+  {
+    "block": "palette",
+    "name": "Command palette",
+    "type": "Navigation",
+    "bg": "#20232d",
+    "ref": "command",
+    "summary": "Crée une palette de commandes navigable au clavier avec recherche filtrée. Permets de changer le thème, afficher la date, générer une couleur et basculer en mode compact. Affiche le résultat de la commande.",
+    "assets": {}
+  },
+  {
+    "block": "faq",
+    "name": "Delivery FAQ",
+    "type": "Navigation",
+    "bg": "#dfd9cd",
+    "ref": "accordion",
+    "summary": "Compose une FAQ éditoriale avec les rubriques produits, livraison et retours. Utilise un accordéon accessible au clavier, rétractable et limité à une réponse visible, avec indicateur rotatif.",
+    "assets": {}
+  },
+  {
+    "block": "atlas",
+    "name": "Atlas navigation",
+    "type": "Navigation",
+    "bg": "#d6dbd2",
+    "ref": "dropdown-menu",
+    "summary": "Conçois un en-tête de voyage sur une grande photo. Ajoute un menu déroulant accessible pour changer la destination, un bouton favori par destination et une mise en page adaptée au téléphone.",
+    "assets": {
+      "dunes": "https://images.unsplash.com/photo-1509316785289-025f5b846b35",
+      "green": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e",
+      "mount": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b"
+    }
+  },
+  {
+    "block": "gradient",
+    "name": "Gradient studio",
+    "type": "Tools",
+    "bg": "#17161f",
+    "ref": null,
+    "summary": "Crée un générateur de dégradés CSS avec deux couleurs, un angle ajustable, une commande aléatoire et un bouton de copie. Laisse le code sélectionnable en cas de refus du presse-papiers.",
+    "assets": {}
+  },
+  {
+    "block": "compare",
+    "name": "Before & after",
+    "type": "Media",
+    "bg": "#e9e6dd",
+    "ref": null,
+    "summary": "Réalise un comparateur photo noir et blanc et couleur avec curseur tactile et clavier. Aligne les deux vues au pixel près et propose une réinitialisation à 50 %.",
+    "assets": {
+      "paris": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34"
+    }
+  },
+  {
+    "block": "upload",
+    "name": "Image dropzone",
+    "type": "Forms",
+    "bg": "#dae8ff",
+    "ref": null,
+    "summary": "Développe une zone de dépôt pour PNG, JPEG et WebP avec sélection au clavier, validation du format et de la taille, aperçu local et retrait. Ne transmets aucun fichier au serveur.",
+    "assets": {}
+  },
+  {
+    "block": "bag",
+    "name": "Cart drawer",
+    "type": "Cards",
+    "bg": "#ffe099",
+    "ref": "sheet",
+    "summary": "Crée un panier latéral accessible pour un casque audio avec ajout, quantité, suppression, total en DH et état vide. Le tiroir doit se fermer avec Échap et rendre le focus au déclencheur.",
+    "assets": {
+      "orange": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+    }
+  },
+  {
+    "block": "team",
+    "name": "Team permissions",
+    "type": "Forms",
+    "bg": "#d7e6e7",
+    "ref": "popover",
+    "summary": "Réalise un gestionnaire d’équipe avec avatars, ajout par e-mail dans un popover, contrôle des doublons, changement de rôle et suppression. Les changements sont locaux, aucun e-mail ne part.",
+    "assets": {
+      "man": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d",
+      "woman": "https://images.unsplash.com/photo-1494790108377-be9c29b29330",
+      "girl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb"
+    }
+  },
+  {
+    "block": "pass",
+    "name": "Backstage 3D pass",
+    "type": "Cards",
+    "bg": "radial-gradient(ellipse at top,#493960,#16141c 74%)",
+    "ref": null,
+    "summary": "Crée un badge de concert à deux faces en perspective CSS 3D. Incline-le au pointeur, retourne-le au clic, au toucher et au clavier. Affiche les informations pratiques au dos. Respecte la réduction des mouvements.",
+    "assets": {
+      "concert": "https://images.unsplash.com/photo-1506157786151-b8491531f063"
+    }
+  },
+  {
+    "block": "tasks",
+    "name": "Sprint checklist",
+    "type": "Tools",
+    "bg": "#e6e8ef",
+    "ref": null,
+    "summary": "Développe une liste de tâches Scrum avec création, validation, suppression, filtre des tâches restantes et barre de progression calculée en direct. Prévois un état vide.",
+    "assets": {}
+  },
+  {
+    "block": "focus",
+    "name": "Focus timer",
+    "type": "Tools",
+    "bg": "#e7d3b7",
+    "ref": null,
+    "summary": "Crée un minuteur de concentration avec modes 25 minutes et pause de 5 minutes. Synchronise la progression circulaire sur une échéance réelle pour éviter la dérive. Propose pause, reprise et remise à zéro.",
+    "assets": {}
+  },
+  {
+    "block": "seats",
+    "name": "Cinema seats",
+    "type": "Buttons",
+    "bg": "#1d2435",
+    "ref": null,
+    "summary": "Crée un sélecteur de places de cinéma. Distingue places disponibles, réservées et sélectionnées. Calcule le prix à 65 DH par siège et affiche un récapitulatif modifiable, sans prélèvement.",
+    "assets": {}
+  },
+  {
+    "block": "pulse",
+    "name": "Traffic insights",
+    "type": "Cards",
+    "bg": "#cce4ed",
+    "ref": null,
+    "summary": "Crée une carte de trafic à histogramme interactif. Permets de comparer deux semaines de données locales, de consulter une journée au survol, au toucher ou au clavier et de basculer entre visiteurs et visites.",
+    "assets": {}
+  },
+  {
+    "block": "peak",
+    "name": "Summit header",
+    "type": "Headers",
+    "bg": "#d7dfe7",
+    "ref": null,
+    "summary": "Crée un en-tête responsive avec photo plein cadre, sélection de destination, navigation entre trois paysages et menu compact sur mobile.",
+    "assets": {
+      "alps": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e",
+      "night": "https://images.unsplash.com/photo-1519681393784-d120267933ba",
+      "green": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e"
+    }
+  },
+  {
+    "block": "market",
+    "name": "Market header",
+    "type": "Headers",
+    "bg": "#f7e6cb",
+    "ref": null,
+    "summary": "Construis un header e-commerce avec recherche instantanée, panier local, total en dirhams et suppression d’article.",
+    "assets": {
+      "orange": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
+      "sneaker": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+      "speaker": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1"
+    }
+  },
+  {
+    "block": "orbit-nav",
+    "name": "Product mega menu",
+    "type": "Navigation",
+    "bg": "#d8d5fc",
+    "ref": null,
+    "summary": "Développe une navigation avec méga-menu, groupes de produits, accès par clavier, sélection de page et fermeture par Échap.",
+    "assets": {}
+  },
+  {
+    "block": "dock",
+    "name": "Floating navbar",
+    "type": "Navigation",
+    "bg": "#172231",
+    "ref": null,
+    "summary": "Crée une barre de navigation basse avec icônes, indicateur de section active, passage entre quatre vues et favoris par lieu.",
+    "assets": {
+      "lake": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1",
+      "paris": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34",
+      "tokyo": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf"
+    }
+  },
+  {
+    "block": "agency-footer",
+    "name": "Studio footer",
+    "type": "Footers",
+    "bg": "#c1b9ae",
+    "ref": null,
+    "summary": "Conçois un pied de page pour une agence avec horloge locale, sélection de bureau, copie de l’adresse et lien mailto.",
+    "assets": {}
+  },
+  {
+    "block": "shop-footer",
+    "name": "Store footer",
+    "type": "Footers",
+    "bg": "#ede3d7",
+    "ref": null,
+    "summary": "Crée un footer de boutique avec rubriques dépliables et sélection de pays qui adapte le seuil de livraison gratuite.",
+    "assets": {}
+  },
+  {
+    "block": "insights",
+    "name": "Revenue dashboard",
+    "type": "Dashboards",
+    "bg": "#1b2130",
+    "ref": null,
+    "summary": "Crée un tableau de bord avec courbe SVG, indicateurs calculés, choix de période et détail accessible au clavier ou au pointeur.",
+    "assets": {}
+  },
+  {
+    "block": "ledger",
+    "name": "Orders dashboard",
+    "type": "Dashboards",
+    "bg": "#dde6e6",
+    "ref": null,
+    "summary": "Construis un tableau de commandes filtrable avec recherche par client, statut de livraison, total calculé et export CSV des lignes visibles.",
+    "assets": {}
+  },
+  {
+    "block": "sprint",
+    "name": "Project dashboard",
+    "type": "Dashboards",
+    "bg": "#ede8f8",
+    "ref": null,
+    "summary": "Développe un tableau de bord de gestion de projets. Préserve les tâches de chaque projet et calcule les progrès à partir des cases cochées.",
+    "assets": {
+      "woman": "https://images.unsplash.com/photo-1494790108377-be9c29b29330",
+      "guy": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e"
+    }
+  },
+  {
+    "block": "rail",
+    "name": "Workspace sidebar",
+    "type": "Navigation",
+    "bg": "#d1d7dc",
+    "ref": null,
+    "summary": "Crée un tableau de bord avec barre latérale rétractable, vues de dossiers et actions pour marquer ou retirer des favoris.",
+    "assets": {}
+  },
+  {
+    "block": "voucher",
+    "name": "Discount code",
+    "type": "Commerce",
+    "bg": "#deeee8",
+    "ref": null,
+    "summary": "Appliquer un code de réduction et recalculer le total, avec erreur et annulation.",
+    "assets": {}
+  },
+  {
+    "block": "delivery",
+    "name": "Delivery selector",
+    "type": "Commerce",
+    "bg": "#d2e8fa",
+    "ref": null,
+    "summary": "Comparer trois modes de livraison et afficher le coût et le délai estimé.",
+    "assets": {}
+  },
+  {
+    "block": "installments",
+    "name": "Installment planner",
+    "type": "Commerce",
+    "bg": "#dfe6f7",
+    "ref": null,
+    "summary": "Calculer un échéancier sans frais, répartir les centimes et afficher les mensualités.",
+    "assets": {}
+  },
+  {
+    "block": "feedback",
+    "name": "Product rating",
+    "type": "Commerce",
+    "bg": "#f4e4d5",
+    "ref": null,
+    "summary": "Collecter une note et un commentaire local, puis proposer une modification.",
+    "assets": {}
+  },
+  {
+    "block": "fit",
+    "name": "Size guide",
+    "type": "Commerce",
+    "bg": "#242930",
+    "ref": null,
+    "summary": "Recommander une taille de haut à partir du tour de poitrine, convertir entre centimètres et pouces.",
+    "assets": {}
+  },
+  {
+    "block": "compare-plans",
+    "name": "Plan comparison",
+    "type": "Commerce",
+    "bg": "#ede9fc",
+    "ref": null,
+    "summary": "Sélectionner une formule et afficher les options incluses selon un tableau de comparaison.",
+    "assets": {}
+  },
+  {
+    "block": "shipping-meter",
+    "name": "Free shipping goal",
+    "type": "Commerce",
+    "bg": "#deeee8",
+    "ref": null,
+    "summary": "Calculer la livraison offerte à partir du montant de la commande avec un sélecteur de quantité.",
+    "assets": {
+      "orange": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+    }
+  },
+  {
+    "block": "receipt",
+    "name": "Tax invoice",
+    "type": "Commerce",
+    "bg": "#d2e8fa",
+    "ref": null,
+    "summary": "Éditer le nombre d’heures et le taux de taxe puis imprimer le détail HT et TTC.",
+    "assets": {}
+  },
+  {
+    "block": "returns",
+    "name": "Return request",
+    "type": "Commerce",
+    "bg": "#f4dee7",
+    "ref": null,
+    "summary": "Choisir le motif du retour et le mode de remboursement puis afficher un récapitulatif local.",
+    "assets": {
+      "sneaker": "https://images.unsplash.com/photo-1542291026-7eec264c27ff"
+    }
+  },
+  {
+    "block": "stock",
+    "name": "Stock by location",
+    "type": "Commerce",
+    "bg": "#dfe6f7",
+    "ref": null,
+    "summary": "Vérifier les stocks par pointure dans trois magasins et filtrer les ruptures.",
+    "assets": {}
+  },
+  {
+    "block": "brief",
+    "name": "Project intake",
+    "type": "Forms",
+    "bg": "#ede9fc",
+    "ref": null,
+    "summary": "Préparer un brief par étapes avec type de site, budget et échéance.",
+    "assets": {}
+  },
+  {
+    "block": "address",
+    "name": "Address form",
+    "type": "Forms",
+    "bg": "#deeee8",
+    "ref": null,
+    "summary": "Valider l’adresse de livraison et un code postal marocain à cinq chiffres avant de revoir le formulaire.",
+    "assets": {}
+  },
+  {
+    "block": "consent",
+    "name": "Cookie preferences",
+    "type": "Forms",
+    "bg": "#dfe6f7",
+    "ref": null,
+    "summary": "Enregistrer des préférences de cookies facultatifs localement avec refus par défaut et gestion du stockage indisponible.",
+    "assets": {}
+  },
+  {
+    "block": "tags",
+    "name": "Multi-select skills",
+    "type": "Forms",
+    "bg": "#d2e8fa",
+    "ref": null,
+    "summary": "Rechercher et associer jusqu’à quatre services puis retirer un élément.",
+    "assets": {}
+  },
+  {
+    "block": "availability",
+    "name": "Appointment slots",
+    "type": "Forms",
+    "bg": "#f4dee7",
+    "ref": null,
+    "summary": "Sélectionner un créneau, éviter les horaires indisponibles et confirmer une sélection locale.",
+    "assets": {}
+  },
+  {
+    "block": "contact",
+    "name": "Contact composer",
+    "type": "Forms",
+    "bg": "#f4e4d5",
+    "ref": null,
+    "summary": "Préparer un e-mail avec sujet et message encodés, sans envoi automatique.",
+    "assets": {}
+  },
+  {
+    "block": "poll",
+    "name": "Customer poll",
+    "type": "Forms",
+    "bg": "#242930",
+    "ref": null,
+    "summary": "Choisir une fonctionnalité, recalculer la répartition des votes de démonstration et annuler son choix.",
+    "assets": {}
+  },
+  {
+    "block": "reminders",
+    "name": "Notification settings",
+    "type": "Forms",
+    "bg": "#ede9fc",
+    "ref": null,
+    "summary": "Gérer des abonnements aux alertes avec une sélection globale et un récapitulatif.",
+    "assets": {}
+  },
+  {
+    "block": "support",
+    "name": "Support search",
+    "type": "Forms",
+    "bg": "#d2e8fa",
+    "ref": null,
+    "summary": "Chercher une réponse par mot-clé dans les questions et les réponses et prévoir la réinitialisation.",
+    "assets": {}
+  },
+  {
+    "block": "onboard",
+    "name": "Setup checklist",
+    "type": "Forms",
+    "bg": "#deeee8",
+    "ref": null,
+    "summary": "Guider la mise en ligne avec étapes successives, contrôles d’état et réinitialisation.",
+    "assets": {}
+  },
+  {
+    "block": "hours",
+    "name": "Time tracker",
+    "type": "Tools",
+    "bg": "#242930",
+    "ref": null,
+    "summary": "Chronométrer un projet et calculer les honoraires en direct à un tarif horaire réglable.",
+    "assets": {}
+  },
+  {
+    "block": "budget",
+    "name": "Budget tracker",
+    "type": "Tools",
+    "bg": "#deeee8",
+    "ref": null,
+    "summary": "Ajouter une dépense et indiquer le montant restant ou le dépassement du budget.",
+    "assets": {}
+  },
+  {
+    "block": "timezone",
+    "name": "Meeting planner",
+    "type": "Tools",
+    "bg": "#dfe6f7",
+    "ref": null,
+    "summary": "Comparer les heures locales de trois villes pour un créneau en UTC, en tenant compte des changements de date.",
+    "assets": {}
+  },
+  {
+    "block": "contrast",
+    "name": "Contrast checker",
+    "type": "Tools",
+    "bg": "#ede9fc",
+    "ref": null,
+    "summary": "Calculer le rapport de contraste WCAG pour deux couleurs et indiquer les seuils AA et AAA pour le texte courant.",
+    "assets": {}
+  },
+  {
+    "block": "paginator",
+    "name": "Client directory",
+    "type": "Tools",
+    "bg": "#d2e8fa",
+    "ref": null,
+    "summary": "Parcourir un annuaire paginé avec tri par nom et taille des pages configurable.",
+    "assets": {}
+  },
+  {
+    "block": "timeline",
+    "name": "Order timeline",
+    "type": "Tools",
+    "bg": "#deeee8",
+    "ref": null,
+    "summary": "Visualiser les étapes d’une expédition avec date, état courant et informations détaillées pour chaque étape.",
+    "assets": {}
+  },
+  {
+    "block": "margin",
+    "name": "Margin calculator",
+    "type": "Tools",
+    "bg": "#f4e4d5",
+    "ref": null,
+    "summary": "Comparer la marge et le bénéfice par produit avec les frais de transaction.",
+    "assets": {}
+  },
+  {
+    "block": "approval",
+    "name": "Review queue",
+    "type": "Tools",
+    "bg": "#dfe6f7",
+    "ref": null,
+    "summary": "Accepter ou renvoyer des demandes, faire évoluer le compteur et réinitialiser la file de démonstration.",
+    "assets": {}
+  },
+  {
+    "block": "snippet",
+    "name": "UTM link builder",
+    "type": "Tools",
+    "bg": "#d2e8fa",
+    "ref": null,
+    "summary": "Créer un lien de campagne HTTPS avec paramètres UTM encodés sans perdre les paramètres existants.",
+    "assets": {}
+  },
+  {
+    "block": "export-table",
+    "name": "Inventory export",
+    "type": "Tools",
+    "bg": "#242930",
+    "ref": null,
+    "summary": "Sélectionner un sous-ensemble du stock et exporter les références, quantités et valeurs en CSV.",
+    "assets": {}
+  }
+]

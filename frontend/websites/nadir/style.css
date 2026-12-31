@@ -1,0 +1,74 @@
+:root {
+  --paper: #b73622;
+  --ink: #fff1da;
+  --accent: #341611;
+  --display: "Nadir Studio";
+  --size: 12.17vw;
+}
+
+header .logo,
+.copy small {
+  font-weight: 710;
+}
+.hero {
+  min-height: 55vw;
+  padding: 20px 8vw 12vw;
+  position: relative;
+}
+.hero:after {
+  content: var(--display);
+  position: absolute;
+  bottom: -0.6vw;
+  line-height: 0.84;
+  font-size: var(--size);
+  font-weight: 700;
+  letter-spacing: -0.085em;
+  white-space: nowrap;
+  left: 2vw;
+  opacity: 0.36;
+  text-transform: uppercase;
+}
+.copy h1 {
+  font-size: 6.5vw;
+  letter-spacing: -0.06em;
+}
+.visual {
+  height: min(34vw, 650px);
+  justify-self: center;
+  width: 76%;
+}
+.visual img {
+  border-radius: 7px;
+  object-position: 50% 28%;
+}
+.copy .cta,
+header .pill {
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 7px;
+}
+.numbers,
+.action {
+  background: #19191b;
+  color: #f5efea;
+  --ink: #f5efea;
+  --paper: #19191b;
+}
+.numbers {
+  padding-block: 45px;
+}
+@media (max-width: 760px) {
+  .hero {
+    padding-top: 45px;
+  }
+  .visual {
+    width: 86%;
+    height: 89vw;
+  }
+  .copy h1 {
+    font-size: 13vw;
+  }
+  .hero {
+    padding-bottom: 19vw;
+  }
+}

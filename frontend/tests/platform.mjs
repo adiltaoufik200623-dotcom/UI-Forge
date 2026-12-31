@@ -1,0 +1,46 @@
+import {chromium} from "playwright";
+import {execFileSync} from "node:child_process";
+import assert from "node:assert/strict";
+const base="http://127.0.0.1:3097";
+assert.equal((await fetch(base+"/api/site")).headers.get("x-forge-test"),"isolated","Testing server required");
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:["--disable-webgl"]});
+try{
+ const p=await browser.newPage({reducedMotion:"reduce"});
+ const issues=[];
+ p.on("pageerror",e=>issues.push(e.message));p.on("console",m=>{if(m.type()==="error")issues.push(m.text().slice(0,130))});
+ p.setDefaultTimeout(30000);
+ const widths=async()=>{for(const width of [375,390,768,1024,1440,1920]){
+  await p.setViewportSize({width,height:860});
+  const w=await p.evaluate(()=>document.documentElement.scrollWidth);
+  if(w>width)issues.push([p.url(),width,w]);
+ }};
+ const adminDirect=await p.request.get(base+"/admin",{maxRedirects:0});
+ assert.equal(adminDirect.status(),303);
+ assert.equal(adminDirect.headers().location,"/admin/login");
+ await p.goto(base+"/contact");await p.locator("textarea").waitFor();await widths();
+ await p.locator("input[name=name]").fill("QA");
+ await p.locator("input[name=email]").fill("qa@example.invalid");
+ await p.locator("textarea").fill("UI Forge test");
+ await p.getByText("Send message").click();await p.getByText("Your message has been received.").waitFor();
+ console.log("Contact OK");
+ await p.goto(base+"/admin/login");await p.locator("input[name=email]").waitFor();await widths();
+ assert.equal(await p.getByRole("button",{name:/Apple|Google|GitHub/}).count(),0);
+ assert.equal(await p.locator("input").count(),2);
+ assert.equal(await p.locator("form button[type=submit]").count(),1);
+ const [email,password]=JSON.parse(execFileSync("php",["tests/owner-fixture.php"],{cwd:"..",env:{...process.env,APP_ENV:"testing"}}));
+ await p.locator("input[name=email]").fill(email); await p.locator("input[name=password]").fill(password);
+ await p.locator("form button[type=submit]").click();
+ await p.waitForURL(/\/admin$/);
+ await p.locator(".ops .statistics").first().waitFor();await widths();console.log("Owner dashboard OK");
+ await p.getByRole("button",{name:"All sections"}).click();await p.locator(".railMenu").getByRole("button",{name:"Integrations",exact:true}).click();
+ await p.locator(".services section").nth(7).waitFor();await widths();
+ const mysql=p.locator(".services section").filter({hasText:"MySQL"});
+ await mysql.getByText("Check connection").click();
+ await mysql.locator('[role="status"]').getByText("Connected").waitFor();
+ await p.getByRole("button",{name:"All sections"}).click();await p.getByRole("button",{name:"Billing",exact:true}).click();
+ await p.getByText("sandbox · 30-day access").waitFor();
+ await p.getByLabel("Switch theme").click();await p.locator(".ops.night").waitFor();
+ await p.getByRole("button",{name:"All sections"}).click();await p.locator(".railMenu").getByRole("button",{name:"Users",exact:true}).click();await p.locator(".ops table").waitFor();await widths();
+ await p.goto(base+"/?view=account");await p.locator(".signed").waitFor();await p.getByText("Admin Dashboard").waitFor();await widths();
+ assert.deepEqual(issues,[]);console.log("OK · 6 widths, admin, account, contact and console");
+}finally{await browser.close()}

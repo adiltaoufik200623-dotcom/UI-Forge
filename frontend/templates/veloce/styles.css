@@ -1,0 +1,114 @@
+body {
+  background: #e1e2df;
+  color: #171717;
+}
+.brand,
+h1,
+h2,
+.data b {
+  font-family: Arial, sans-serif;
+  font-style: italic;
+  font-weight: 1000;
+  letter-spacing: -0.09em;
+}
+header {
+  border-bottom: 2px solid;
+}
+main {
+  height: calc(93svh - 80px);
+  min-height: 490px;
+  position: relative;
+  overflow: hidden;
+}
+h1 {
+  font-size: min(28vw, 49vh);
+  position: absolute;
+  text-align: center;
+  width: 100%;
+  color: var(--paint);
+  line-height: 1.05;
+}
+.scene3d {
+  position: absolute;
+  bottom: 2%;
+  height: 87%;
+  width: 100%;
+}
+.scene3d canvas {
+  transform: scale(1.28);
+  transform-origin: 50% 40%;
+}
+.livery,
+.data {
+  position: absolute;
+  bottom: 6%;
+}
+.data {
+  right: 1%;
+  text-align: right;
+}
+.data b {
+  font-size: 46px;
+}
+.livery button {
+  width: 31px;
+  height: 26px;
+  transform: skew(-16deg);
+}
+.livery .row {
+  margin: 14px 0 0 8px;
+}
+.livery button[aria-pressed="true"] {
+  outline: 2px solid;
+  outline-offset: 3px;
+}
+#setup {
+  padding: 56px 0;
+  border-top: 2px solid;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+h2 {
+  margin: 14px 0;
+}
+.sliders {
+  display: grid;
+  gap: 20px;
+}
+input {
+  accent-color: var(--paint);
+  width: 100%;
+  display: block;
+  margin-top: 12px;
+}
+.sliders button {
+  text-align: left;
+  text-decoration: underline;
+}
+@media (max-width: 740px) {
+  main {
+    height: 118vw;
+    min-height: 385px;
+  }
+  h1 {
+    font-size: 34vw;
+    top: 6%;
+  }
+  .scene3d {
+    bottom: 10%;
+  }
+  .scene3d canvas {
+    transform: scale(1.1);
+  }
+  #setup {
+    grid-template-columns: 1fr;
+  }
+  .data b {
+    font-size: 30px;
+  }
+  .livery,
+  .data {
+    bottom: 1%;
+  }
+}

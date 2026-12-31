@@ -1,0 +1,151 @@
+body {
+  color: #171511;
+}
+.gallery {
+  transition: background-color 0.65s;
+  overflow: hidden;
+}
+header {
+  border-bottom: 1px solid;
+}
+.brand {
+  font-size: 32px;
+  font-weight: 900;
+}
+main {
+  height: calc(100svh - 100px);
+  min-height: 530px;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.type {
+  position: absolute;
+  top: 9%;
+  left: 0;
+  pointer-events: none;
+  width: 100%;
+}
+h1 {
+  font-size: 14.1vw;
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.093em;
+}
+.scene3d {
+  height: 100%;
+  width: 80%;
+  position: absolute;
+  right: 0;
+}
+.scene3d figcaption {
+  bottom: 6%;
+}
+.info,
+.pager {
+  position: absolute;
+  bottom: 6%;
+}
+.info {
+  left: 0;
+  font-size: 17px;
+}
+.pager {
+  right: 0;
+  display: flex;
+  gap: 8px;
+}
+.pager button {
+  font-size: 30px;
+  border: 1px solid;
+  border-radius: 50%;
+  width: 62px;
+  height: 62px;
+}
+.pager button:hover {
+  background: #111;
+  color: #fff;
+}
+section {
+  padding-top: 64px;
+  border-top: 1px solid;
+  margin-bottom: 80px;
+}
+h2 {
+  margin-bottom: 30px;
+}
+#index button {
+  border-top: 1px solid #14120d77;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 6% 28% 1fr 1fr auto;
+  align-items: center;
+  padding: 18px 0;
+  text-align: left;
+}
+#index button[aria-pressed="true"] b {
+  text-decoration: underline;
+}
+#index b {
+  font-size: 3vw;
+  letter-spacing: -0.05em;
+}
+section p {
+  font-size: clamp(20px, 2.5vw, 40px);
+  line-height: 1.24;
+  letter-spacing: -0.04em;
+  margin: 28px 0;
+}
+input {
+  accent-color: black;
+  vertical-align: middle;
+}
+@media (max-width: 720px) {
+  main {
+    min-height: 540px;
+    height: 80svh;
+  }
+  .scene3d {
+    width: 100%;
+    height: 70%;
+    top: 14%;
+  }
+  .type {
+    top: 4%;
+  }
+  .info {
+    font-size: 14px;
+  }
+  .pager button {
+    width: 43px;
+    height: 43px;
+    font-size: 20px;
+  }
+  #index button {
+    grid-template-columns: 10% 1fr 1fr auto;
+    font-size: 12px;
+  }
+  #index span:nth-child(4) {
+    display: none;
+  }
+  #index b {
+    font-size: 19px;
+  }
+}
+@media (min-width: 721px) {
+  .scene3d {
+    width: 65%;
+  }
+  .type {
+    top: 8%;
+  }
+  h1 {
+    font-size: 10.7vw;
+  }
+  .type:has(+ figure) {
+    z-index: 1;
+  }
+  h1 {
+    position: relative;
+  }
+}

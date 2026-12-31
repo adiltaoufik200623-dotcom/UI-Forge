@@ -1,0 +1,36 @@
+name: forge_mobile
+description: UI Forge mobile pattern studio
+publish_to: none
+version: 1.1.0+2
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+dependencies:
+  cupertino_icons: 1.0.8
+  file_picker: ^8.1.2
+  flutter:
+    sdk: flutter
+  image_picker: ^1.1.2
+  path_provider: ^2.1.5
+  url_launcher: ^6.3.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/photos/
+    - assets/thumbs/
+    - assets/Lora-LICENSE.txt
+    - assets/brands/
+    - assets/Inter-LICENSE.txt
+  fonts:
+    - family: Lora
+      fonts:
+        - asset: assets/Lora.ttf
+          style: italic
+    - family: Roboto
+      fonts:
+        - asset: assets/Inter.ttf
+    - family: Inter
+      fonts:
+        - asset: assets/Inter.ttf

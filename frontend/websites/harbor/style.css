@@ -1,0 +1,44 @@
+:root {
+  --paper: #f5f5ee;
+  --ink: #123e3f;
+  --accent: #fdbf6b;
+  --display: "Harbor Homes";
+  --size: 12.17vw;
+}
+
+header {
+  border-bottom: 1px solid var(--rule);
+}
+.visual img {
+  border-radius: 20px;
+}
+.copy small {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: bold;
+}
+.copy small:before {
+  content: "";
+  background: var(--accent);
+  width: 9px;
+  height: 9px;
+  border-radius: 100%;
+}
+.hero {
+  grid-template-columns: 47fr 53fr;
+}
+.copy h1 {
+  font-size: clamp(58px, 7vw, 150px);
+}
+.numbers {
+  padding-block: 42px;
+}
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .copy h1 {
+    font-size: 13vw;
+  }
+}

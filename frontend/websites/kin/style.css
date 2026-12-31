@@ -1,0 +1,90 @@
+:root {
+  --paper: #f5efdd;
+  --ink: #193c2c;
+  --accent: #fdd454;
+  --display: "Kin Works";
+  --size: 16.22vw;
+}
+
+header {
+  position: absolute;
+  inset: 0 0 auto;
+  color: white;
+  border-bottom: 1px solid #fff5;
+}
+header .pill,
+.copy .cta {
+  background: var(--accent);
+  color: #17190e;
+}
+.hero {
+  display: flex;
+  justify-content: center;
+  min-height: clamp(690px, 66vw, 1030px);
+  color: #fff;
+  text-align: center;
+  padding-top: 148px;
+}
+.visual,
+.visual:after {
+  position: absolute;
+  inset: 0;
+  height: auto;
+}
+.visual:after {
+  content: "";
+  background: linear-gradient(#100e0c99, #0d100a50, #0e0e0d99);
+}
+.copy h1 {
+  font: 400 clamp(62px, 8.8vw, 165px) / 0.96 Georgia;
+  letter-spacing: -0.067em;
+  max-width: 13ch;
+}
+.copy p {
+  margin-inline: auto;
+}
+.copy .row {
+  justify-content: center;
+}
+.numbers {
+  justify-content: space-evenly;
+}
+.action > h2,
+.action > small {
+  text-align: center;
+  display: block;
+}
+.action h2,
+.about h2,
+.logo {
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+.choice {
+  border-radius: 3px;
+}
+@media (max-width: 760px) {
+  .hero {
+    min-height: 78svh;
+    padding-block: 130px 78px;
+  }
+  .copy h1 {
+    font-size: 14vw;
+  }
+}
+
+.hero {
+  justify-content: flex-start;
+  text-align: left;
+}
+.copy .row {
+  justify-content: flex-start;
+}
+.copy p {
+  margin-left: 0;
+}
+.copy h1 {
+  font-family: Arial;
+  font-weight: 700;
+  max-width: 10ch;
+}

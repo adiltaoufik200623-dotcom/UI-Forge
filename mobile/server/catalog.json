@@ -1,0 +1,1348 @@
+{
+  "vesper": {
+    "title": "Vesper",
+    "category": "Architecture",
+    "action": "Request a visit",
+    "widget": "VesperDemo",
+    "photos": [
+      "modern",
+      "living",
+      "pool"
+    ],
+    "app": true,
+    "accent": 4293580990,
+    "radius": 26,
+    "dark": true
+  },
+  "apex": {
+    "title": "Apex",
+    "category": "Car rental",
+    "action": "Select a ride",
+    "widget": "ApexDemo",
+    "photos": [
+      "car",
+      "porsche",
+      "drive"
+    ],
+    "app": true,
+    "accent": 4293064798,
+    "radius": 16,
+    "dark": true
+  },
+  "riviera": {
+    "title": "Riviera",
+    "category": "Travel",
+    "action": "Save itinerary",
+    "widget": "RivieraDemo",
+    "photos": [
+      "resort",
+      "boat",
+      "venice"
+    ],
+    "app": true,
+    "accent": 4294962621,
+    "radius": 20,
+    "dark": true
+  },
+  "maison": {
+    "title": "Maison",
+    "category": "Furniture",
+    "action": "Add to basket",
+    "widget": "MaisonDemo",
+    "photos": [
+      "chair",
+      "couch",
+      "interior"
+    ],
+    "app": true,
+    "accent": 4286601528,
+    "radius": 12,
+    "dark": false
+  },
+  "altitude": {
+    "title": "Altitude",
+    "category": "Outdoor",
+    "action": "Save route",
+    "widget": "AltitudeDemo",
+    "photos": [
+      "ski",
+      "peak",
+      "snow"
+    ],
+    "app": true,
+    "accent": 4290896895,
+    "radius": 24,
+    "dark": true
+  },
+  "verre": {
+    "title": "Verre",
+    "category": "Dining",
+    "action": "Book a table",
+    "widget": "VerreDemo",
+    "photos": [
+      "table",
+      "chef",
+      "dinner"
+    ],
+    "app": true,
+    "accent": 4294956199,
+    "radius": 26,
+    "dark": true
+  },
+  "meridian": {
+    "title": "Meridian",
+    "category": "Watches",
+    "action": "Send request",
+    "widget": "MeridianDemo",
+    "photos": [
+      "time",
+      "watch",
+      "gold"
+    ],
+    "app": true,
+    "accent": 4292852106,
+    "radius": 16,
+    "dark": true
+  },
+  "shift": {
+    "title": "Shift",
+    "category": "Mobility",
+    "action": "Start journey",
+    "widget": "ShiftDemo",
+    "photos": [
+      "moto",
+      "bike",
+      "sea"
+    ],
+    "app": true,
+    "accent": 4294800455,
+    "radius": 20,
+    "dark": true
+  },
+  "sona": {
+    "title": "Sona",
+    "category": "Audio",
+    "action": "Save playlist",
+    "widget": "SonaDemo",
+    "photos": [
+      "record",
+      "vinyl",
+      "headphones"
+    ],
+    "app": true,
+    "accent": 4293306364,
+    "radius": 12,
+    "dark": true
+  },
+  "museo": {
+    "title": "Museo",
+    "category": "Culture",
+    "action": "Reserve a pass",
+    "widget": "MuseoDemo",
+    "photos": [
+      "artwork",
+      "museum",
+      "gallery"
+    ],
+    "app": true,
+    "accent": 4291181605,
+    "radius": 24,
+    "dark": false
+  },
+  "atelier": {
+    "title": "Atelier",
+    "category": "Fashion",
+    "action": "Add to bag",
+    "widget": "AtelierDemo",
+    "photos": [
+      "wear",
+      "look",
+      "model"
+    ],
+    "app": true,
+    "accent": 4280558366,
+    "radius": 26,
+    "dark": false
+  },
+  "vela": {
+    "title": "Vela",
+    "category": "Yachting",
+    "action": "Reserve charter",
+    "widget": "VelaDemo",
+    "photos": [
+      "boat",
+      "ocean",
+      "wave"
+    ],
+    "app": true,
+    "accent": 4287289336,
+    "radius": 16,
+    "dark": true
+  },
+  "nami": {
+    "title": "Nami",
+    "category": "Wellness",
+    "action": "Set reminder",
+    "widget": "NamiDemo",
+    "photos": [
+      "zen",
+      "spa",
+      "forest"
+    ],
+    "app": true,
+    "accent": 4282802772,
+    "radius": 20,
+    "dark": false
+  },
+  "coda": {
+    "title": "Coda",
+    "category": "Events",
+    "action": "Claim ticket",
+    "widget": "CodaDemo",
+    "photos": [
+      "event",
+      "tokyo",
+      "city"
+    ],
+    "app": true,
+    "accent": 4293787473,
+    "radius": 12,
+    "dark": true
+  },
+  "brume": {
+    "title": "Brume",
+    "category": "Beauty",
+    "action": "Add fragrance",
+    "widget": "BrumeDemo",
+    "photos": [
+      "perfume",
+      "skincare",
+      "cream"
+    ],
+    "app": true,
+    "accent": 4285872693,
+    "radius": 24,
+    "dark": false
+  },
+  "mistral": {
+    "title": "Mistral",
+    "category": "Hotels",
+    "action": "Request stay",
+    "widget": "MistralDemo",
+    "photos": [
+      "bali",
+      "hotel",
+      "lodge"
+    ],
+    "app": true,
+    "accent": 4294366873,
+    "radius": 26,
+    "dark": true
+  },
+  "lumen": {
+    "title": "Lumen",
+    "category": "Photography",
+    "action": "Join class",
+    "widget": "LumenDemo",
+    "photos": [
+      "camera",
+      "film",
+      "studio"
+    ],
+    "app": true,
+    "accent": 4294944101,
+    "radius": 16,
+    "dark": true
+  },
+  "nomad": {
+    "title": "Nomad",
+    "category": "Adventure",
+    "action": "Join expedition",
+    "widget": "NomadDemo",
+    "photos": [
+      "tent",
+      "hills",
+      "desert"
+    ],
+    "app": true,
+    "accent": 4294031480,
+    "radius": 20,
+    "dark": true
+  },
+  "interval": {
+    "title": "Interval",
+    "category": "Fitness",
+    "action": "Schedule workout",
+    "widget": "IntervalDemo",
+    "photos": [
+      "cycle",
+      "gym",
+      "trainer"
+    ],
+    "app": true,
+    "accent": 4290117508,
+    "radius": 12,
+    "dark": true
+  },
+  "ritual": {
+    "title": "Ritual",
+    "category": "Coffee",
+    "action": "Add drink",
+    "widget": "RitualDemo",
+    "photos": [
+      "cup",
+      "tea",
+      "coffee"
+    ],
+    "app": true,
+    "accent": 4287120174,
+    "radius": 24,
+    "dark": false
+  },
+  "room_tour": {
+    "title": "Room Tour",
+    "category": "Media",
+    "action": "Select a space",
+    "widget": "RoomTourDemo",
+    "photos": [
+      "modern",
+      "living",
+      "pool"
+    ],
+    "app": false,
+    "accent": 4293711003,
+    "radius": 28,
+    "dark": true
+  },
+  "lens_slider": {
+    "title": "Lens Slider",
+    "category": "Photography",
+    "action": "Compare the color grade",
+    "widget": "LensSliderDemo",
+    "photos": [
+      "peak"
+    ],
+    "app": false,
+    "accent": 4289913564,
+    "radius": 14,
+    "dark": true
+  },
+  "flight_pass": {
+    "title": "Flight Pass",
+    "category": "Travel",
+    "action": "Change seat",
+    "widget": "FlightPassDemo",
+    "photos": [
+      "jet"
+    ],
+    "app": false,
+    "accent": 4280701616,
+    "radius": 22,
+    "dark": false
+  },
+  "track_queue": {
+    "title": "Track Queue",
+    "category": "Audio",
+    "action": "Reorder your queue",
+    "widget": "TrackQueueDemo",
+    "photos": [
+      "record",
+      "headphones",
+      "vinyl"
+    ],
+    "app": false,
+    "accent": 4293899439,
+    "radius": 28,
+    "dark": true
+  },
+  "scent_finder": {
+    "title": "Scent Finder",
+    "category": "Beauty",
+    "action": "Select scent notes",
+    "widget": "ScentFinderDemo",
+    "photos": [
+      "perfume"
+    ],
+    "app": false,
+    "accent": 4284626873,
+    "radius": 14,
+    "dark": false
+  },
+  "trip_budget": {
+    "title": "Trip Budget",
+    "category": "Finance",
+    "action": "Set a saving target",
+    "widget": "TripBudgetDemo",
+    "photos": [
+      "venice"
+    ],
+    "app": false,
+    "accent": 4293711003,
+    "radius": 22,
+    "dark": true
+  },
+  "chapter_list": {
+    "title": "Chapter List",
+    "category": "Education",
+    "action": "Mark lessons as complete",
+    "widget": "ChapterListDemo",
+    "photos": [
+      "camera"
+    ],
+    "app": false,
+    "accent": 4289479709,
+    "radius": 28,
+    "dark": false
+  },
+  "story_reel": {
+    "title": "Story Reel",
+    "category": "Social",
+    "action": "Browse stories",
+    "widget": "StoryReelDemo",
+    "photos": [
+      "tokyo",
+      "city",
+      "venice"
+    ],
+    "app": false,
+    "accent": 4292541059,
+    "radius": 14,
+    "dark": true
+  },
+  "tip_calculator": {
+    "title": "Tip Calculator",
+    "category": "Dining",
+    "action": "Choose a gratuity",
+    "widget": "TipCalculatorDemo",
+    "photos": [
+      "chef"
+    ],
+    "app": false,
+    "accent": 4286402101,
+    "radius": 22,
+    "dark": false
+  },
+  "booking_range": {
+    "title": "Booking Range",
+    "category": "Travel",
+    "action": "Choose arrival and departure",
+    "widget": "BookingRangeDemo",
+    "photos": [
+      "resort"
+    ],
+    "app": false,
+    "accent": 4284626873,
+    "radius": 28,
+    "dark": false
+  },
+  "service_rating": {
+    "title": "Service Rating",
+    "category": "Feedback",
+    "action": "Rate a service",
+    "widget": "ServiceRatingDemo",
+    "photos": [
+      "table"
+    ],
+    "app": false,
+    "accent": 4293711003,
+    "radius": 14,
+    "dark": true
+  },
+  "access_roles": {
+    "title": "Access Roles",
+    "category": "Team",
+    "action": "Set member permissions",
+    "widget": "AccessRolesDemo",
+    "photos": [
+      "lady",
+      "man",
+      "editor"
+    ],
+    "app": false,
+    "accent": 4289479709,
+    "radius": 22,
+    "dark": false
+  },
+  "photo_crop": {
+    "title": "Photo Crop",
+    "category": "Photography",
+    "action": "Adjust zoom and aspect ratio",
+    "widget": "PhotoCropDemo",
+    "photos": [
+      "ice"
+    ],
+    "app": false,
+    "accent": 4292541059,
+    "radius": 28,
+    "dark": true
+  },
+  "stock_alert": {
+    "title": "Stock Alert",
+    "category": "Commerce",
+    "action": "Choose a restock alert",
+    "widget": "StockAlertDemo",
+    "photos": [
+      "time"
+    ],
+    "app": false,
+    "accent": 4286402101,
+    "radius": 14,
+    "dark": false
+  },
+  "shipment_card": {
+    "title": "Shipment Card",
+    "category": "Delivery",
+    "action": "Expand delivery events",
+    "widget": "ShipmentCardDemo",
+    "photos": [
+      "train"
+    ],
+    "app": false,
+    "accent": 4284626873,
+    "radius": 22,
+    "dark": false
+  },
+  "currency_swap": {
+    "title": "Currency Swap",
+    "category": "Finance",
+    "action": "Convert a budget",
+    "widget": "CurrencySwapDemo",
+    "photos": [
+      "maroc"
+    ],
+    "app": false,
+    "accent": 4293711003,
+    "radius": 28,
+    "dark": true
+  },
+  "access_pass": {
+    "title": "Access Pass",
+    "category": "Events",
+    "action": "Reveal a ticket number",
+    "widget": "AccessPassDemo",
+    "photos": [
+      "event"
+    ],
+    "app": false,
+    "accent": 4289479709,
+    "radius": 14,
+    "dark": false
+  },
+  "outfit_poll": {
+    "title": "Outfit Poll",
+    "category": "Social",
+    "action": "Vote on an outfit",
+    "widget": "OutfitPollDemo",
+    "photos": [
+      "wear",
+      "look"
+    ],
+    "app": false,
+    "accent": 4280701616,
+    "radius": 22,
+    "dark": false
+  },
+  "order_archive": {
+    "title": "Order Archive",
+    "category": "Commerce",
+    "action": "Archive and restore an order",
+    "widget": "OrderArchiveDemo",
+    "photos": [
+      "bag",
+      "shoes",
+      "chair"
+    ],
+    "app": false,
+    "accent": 4286402101,
+    "radius": 28,
+    "dark": false
+  },
+  "file_manager": {
+    "title": "File Manager",
+    "category": "Productivity",
+    "action": "Select files in bulk",
+    "widget": "FileManagerDemo",
+    "photos": [
+      "studio",
+      "modern",
+      "living",
+      "villa"
+    ],
+    "app": false,
+    "accent": 4292002303,
+    "radius": 14,
+    "dark": true
+  },
+  "dose_log": {
+    "title": "Dose Log",
+    "category": "Health",
+    "action": "Track water intake",
+    "widget": "DoseLogDemo",
+    "photos": [
+      "wave"
+    ],
+    "app": false,
+    "accent": 4280896063,
+    "radius": 22,
+    "dark": false
+  },
+  "meeting_hours": {
+    "title": "Meeting Hours",
+    "category": "Team",
+    "action": "Find a shared time",
+    "widget": "MeetingHoursDemo",
+    "photos": [
+      "city"
+    ],
+    "app": false,
+    "accent": 4289913564,
+    "radius": 28,
+    "dark": true
+  },
+  "return_form": {
+    "title": "Return Form",
+    "category": "Commerce",
+    "action": "Select a return reason",
+    "widget": "ReturnFormDemo",
+    "photos": [
+      "clothes"
+    ],
+    "app": false,
+    "accent": 4280701616,
+    "radius": 14,
+    "dark": false
+  },
+  "delivery_pin": {
+    "title": "Delivery Pin",
+    "category": "Delivery",
+    "action": "Pick a delivery location",
+    "widget": "DeliveryPinDemo",
+    "photos": [
+      "house",
+      "office"
+    ],
+    "app": false,
+    "accent": 4286402101,
+    "radius": 22,
+    "dark": false
+  },
+  "shipping_goal": {
+    "title": "Shipping Goal",
+    "category": "Commerce",
+    "action": "Reach free delivery",
+    "widget": "ShippingGoalDemo",
+    "photos": [
+      "cup",
+      "bread"
+    ],
+    "app": false,
+    "accent": 4284626873,
+    "radius": 28,
+    "dark": false
+  },
+  "sleep_window": {
+    "title": "Sleep Window",
+    "category": "Wellness",
+    "action": "Choose quiet hours",
+    "widget": "SleepWindowDemo",
+    "photos": [
+      "ski"
+    ],
+    "app": false,
+    "accent": 4293711003,
+    "radius": 14,
+    "dark": true
+  },
+  "menu_sort": {
+    "title": "Menu Sort",
+    "category": "Dining",
+    "action": "Sort by price",
+    "widget": "MenuSortDemo",
+    "photos": [
+      "food",
+      "chef",
+      "bowl"
+    ],
+    "app": false,
+    "accent": 4289479709,
+    "radius": 22,
+    "dark": false
+  },
+  "room_light": {
+    "title": "Room Light",
+    "category": "Smart home",
+    "action": "Adjust light levels",
+    "widget": "RoomLightDemo",
+    "photos": [
+      "living"
+    ],
+    "app": false,
+    "accent": 4292541059,
+    "radius": 28,
+    "dark": true
+  },
+  "reading_mode": {
+    "title": "Reading Mode",
+    "category": "Editorial",
+    "action": "Tune type and spacing",
+    "widget": "ReadingModeDemo",
+    "photos": [
+      "hills"
+    ],
+    "app": false,
+    "accent": 4286402101,
+    "radius": 14,
+    "dark": false
+  },
+  "slide_confirm": {
+    "title": "Slide Confirm",
+    "category": "Checkout",
+    "action": "Slide to confirm an order",
+    "widget": "SlideConfirmDemo",
+    "photos": [
+      "watch"
+    ],
+    "app": false,
+    "accent": 4292002303,
+    "radius": 22,
+    "dark": true
+  },
+  "orbit": {
+    "title": "Orbit",
+    "category": "Finance",
+    "action": "Top up",
+    "widget": "OrbitDemo",
+    "photos": [
+      "music",
+      "bowl",
+      "bridge"
+    ],
+    "app": true,
+    "accent": 4290640739,
+    "radius": 20,
+    "dark": true
+  },
+  "roam": {
+    "title": "Roam",
+    "category": "Travel",
+    "action": "Reserve stay",
+    "widget": "RoamDemo",
+    "photos": [
+      "travel",
+      "hotel",
+      "pool"
+    ],
+    "app": true,
+    "accent": 4294929715,
+    "radius": 20,
+    "dark": false
+  },
+  "kicks": {
+    "title": "Kicks",
+    "category": "Shopping",
+    "action": "Add to bag",
+    "widget": "KicksDemo",
+    "photos": [
+      "shoes",
+      "bag",
+      "clothes"
+    ],
+    "app": true,
+    "accent": 4293211186,
+    "radius": 20,
+    "dark": false
+  },
+  "forma": {
+    "title": "Forma",
+    "category": "Fitness",
+    "action": "Start session",
+    "widget": "FormaDemo",
+    "photos": [
+      "trainer",
+      "yoga",
+      "run"
+    ],
+    "app": true,
+    "accent": 4291538175,
+    "radius": 20,
+    "dark": true
+  },
+  "saffron": {
+    "title": "Saffron",
+    "category": "Delivery",
+    "action": "Place order",
+    "widget": "SaffronDemo",
+    "photos": [
+      "bowl",
+      "pasta",
+      "bread"
+    ],
+    "app": true,
+    "accent": 4294278194,
+    "radius": 20,
+    "dark": false
+  },
+  "dwell": {
+    "title": "Dwell",
+    "category": "Real estate",
+    "action": "Book a visit",
+    "widget": "DwellDemo",
+    "photos": [
+      "house",
+      "home",
+      "room"
+    ],
+    "app": true,
+    "accent": 4280637769,
+    "radius": 20,
+    "dark": false
+  },
+  "bloom": {
+    "title": "Bloom",
+    "category": "Health",
+    "action": "Confirm visit",
+    "widget": "BloomDemo",
+    "photos": [
+      "doctor",
+      "lady",
+      "man"
+    ],
+    "app": true,
+    "accent": 4282548725,
+    "radius": 20,
+    "dark": false
+  },
+  "tempo": {
+    "title": "Tempo",
+    "category": "Productivity",
+    "action": "Complete task",
+    "widget": "TempoDemo",
+    "photos": [
+      "studio",
+      "laptop",
+      "desk"
+    ],
+    "app": true,
+    "accent": 4294689620,
+    "radius": 20,
+    "dark": true
+  },
+  "mosaic": {
+    "title": "Mosaic",
+    "category": "Learning",
+    "action": "Finish lesson",
+    "widget": "MosaicDemo",
+    "photos": [
+      "art",
+      "code",
+      "gallery"
+    ],
+    "app": true,
+    "accent": 4285943019,
+    "radius": 20,
+    "dark": false
+  },
+  "rally": {
+    "title": "Rally",
+    "category": "Booking",
+    "action": "Book court",
+    "widget": "RallyDemo",
+    "photos": [
+      "tennis2",
+      "ball",
+      "fitness"
+    ],
+    "app": true,
+    "accent": 4292736854,
+    "radius": 20,
+    "dark": true
+  },
+  "grovia": {
+    "title": "Grovia",
+    "category": "Delivery",
+    "action": "Place order",
+    "widget": "GroviaDemo",
+    "photos": [
+      "bowl",
+      "bread",
+      "coffee"
+    ],
+    "app": true,
+    "accent": 4280514115,
+    "radius": 20,
+    "dark": false
+  },
+  "noche": {
+    "title": "Noche",
+    "category": "Events",
+    "action": "Get tickets",
+    "widget": "NocheDemo",
+    "photos": [
+      "event",
+      "music",
+      "gallery"
+    ],
+    "app": true,
+    "accent": 4294483926,
+    "radius": 20,
+    "dark": true
+  },
+  "flora": {
+    "title": "Flora",
+    "category": "Shopping",
+    "action": "Add to bag",
+    "widget": "FloraDemo",
+    "photos": [
+      "skincare",
+      "cream",
+      "perfume"
+    ],
+    "app": true,
+    "accent": 4289413726,
+    "radius": 20,
+    "dark": false
+  },
+  "dispatch": {
+    "title": "Dispatch",
+    "category": "Delivery",
+    "action": "Mark delivered",
+    "widget": "DispatchDemo",
+    "photos": [
+      "bag",
+      "bread",
+      "desk"
+    ],
+    "app": true,
+    "accent": 4294818889,
+    "radius": 20,
+    "dark": true
+  },
+  "medina": {
+    "title": "Medina",
+    "category": "Travel",
+    "action": "Save to trip",
+    "widget": "MedinaDemo",
+    "photos": [
+      "maroc",
+      "sand",
+      "outdoor"
+    ],
+    "app": true,
+    "accent": 4289151273,
+    "radius": 20,
+    "dark": false
+  },
+  "fixly": {
+    "title": "Fixly",
+    "category": "Services",
+    "action": "Book service",
+    "widget": "FixlyDemo",
+    "photos": [
+      "room",
+      "plant",
+      "interior"
+    ],
+    "app": true,
+    "accent": 4282472415,
+    "radius": 20,
+    "dark": false
+  },
+  "brief": {
+    "title": "Brief",
+    "category": "Editorial",
+    "action": "Bookmark article",
+    "widget": "BriefDemo",
+    "photos": [
+      "desk",
+      "bridge",
+      "garden"
+    ],
+    "app": true,
+    "accent": 4292866433,
+    "radius": 20,
+    "dark": true
+  },
+  "pulse": {
+    "title": "Pulse",
+    "category": "Social",
+    "action": "Send message",
+    "widget": "PulseDemo",
+    "photos": [
+      "lady",
+      "man",
+      "portrait"
+    ],
+    "app": true,
+    "accent": 4291540989,
+    "radius": 20,
+    "dark": true
+  },
+  "penny": {
+    "title": "Penny",
+    "category": "Finance",
+    "action": "Log expense",
+    "widget": "PennyDemo",
+    "photos": [
+      "bowl",
+      "bridge",
+      "music"
+    ],
+    "app": true,
+    "accent": 4280835563,
+    "radius": 20,
+    "dark": false
+  },
+  "rehome": {
+    "title": "Rehome",
+    "category": "Marketplace",
+    "action": "Make offer",
+    "widget": "RehomeDemo",
+    "photos": [
+      "bag",
+      "interior",
+      "music"
+    ],
+    "app": true,
+    "accent": 4293879867,
+    "radius": 20,
+    "dark": false
+  },
+  "sign_in": {
+    "title": "Sign in",
+    "category": "Auth",
+    "action": "Access your workspace.",
+    "widget": "SigninDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "passcode": {
+    "title": "Passcode",
+    "category": "Auth",
+    "action": "Enter the six digits in your email.",
+    "widget": "PasscodeDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "password_meter": {
+    "title": "Password meter",
+    "category": "Auth",
+    "action": "Check length and character variety.",
+    "widget": "PasswordmeterDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "welcome": {
+    "title": "Welcome",
+    "category": "Navigation",
+    "action": "Swipe through the introduction.",
+    "widget": "WelcomeDemo",
+    "photos": [
+      "travel"
+    ],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "tab_dock": {
+    "title": "Tab dock",
+    "category": "Navigation",
+    "action": "Jump between views.",
+    "widget": "TabdockDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "quick_actions": {
+    "title": "Quick actions",
+    "category": "Navigation",
+    "action": "A modal action sheet.",
+    "widget": "QuickactionsDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "order_steps": {
+    "title": "Order steps",
+    "category": "Delivery",
+    "action": "Track the parcel.",
+    "widget": "OrderstepsDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "item_counter": {
+    "title": "Item counter",
+    "category": "Shopping",
+    "action": "Edit your bag.",
+    "widget": "ItemcounterDemo",
+    "photos": [
+      "bag"
+    ],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "wishlist": {
+    "title": "Wishlist",
+    "category": "Shopping",
+    "action": "Save a product.",
+    "widget": "WishlistDemo",
+    "photos": [
+      "shoes"
+    ],
+    "app": false,
+    "accent": 4294198614,
+    "radius": 20,
+    "dark": false
+  },
+  "price_filter": {
+    "title": "Price filter",
+    "category": "Shopping",
+    "action": "Adjust a budget range.",
+    "widget": "PricefilterDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "promo_code": {
+    "title": "Promo code",
+    "category": "Shopping",
+    "action": "Use FORGE15 for 15% off.",
+    "widget": "PromocodeDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "shipping": {
+    "title": "Shipping",
+    "category": "Delivery",
+    "action": "Choose delivery speed.",
+    "widget": "ShippingDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4294352706,
+    "radius": 20,
+    "dark": false
+  },
+  "size_picker": {
+    "title": "Size picker",
+    "category": "Shopping",
+    "action": "European sizes.",
+    "widget": "SizepickerDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4282221442,
+    "radius": 20,
+    "dark": false
+  },
+  "payment_method": {
+    "title": "Payment method",
+    "category": "Finance",
+    "action": "Select the payment method.",
+    "widget": "PaymentmethodDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4284632813,
+    "radius": 20,
+    "dark": false
+  },
+  "segment_control": {
+    "title": "Segment control",
+    "category": "Navigation",
+    "action": "Change the reporting period.",
+    "widget": "SegmentcontrolDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4281363948,
+    "radius": 20,
+    "dark": false
+  },
+  "balance": {
+    "title": "Balance",
+    "category": "Finance",
+    "action": "Toggle balance visibility.",
+    "widget": "BalanceDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4290573413,
+    "radius": 20,
+    "dark": true
+  },
+  "split_bill": {
+    "title": "Split bill",
+    "category": "Finance",
+    "action": "Divide the total between friends.",
+    "widget": "SplitbillDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "activity_ring": {
+    "title": "Activity ring",
+    "category": "Fitness",
+    "action": "Record your daily water intake.",
+    "widget": "ActivityringDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4284992759,
+    "radius": 20,
+    "dark": true
+  },
+  "weekly_stats": {
+    "title": "Weekly stats",
+    "category": "Finance",
+    "action": "Tap a column to inspect spending.",
+    "widget": "WeeklystatsDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "calendar": {
+    "title": "Calendar",
+    "category": "Booking",
+    "action": "Pick a date for your visit.",
+    "widget": "CalendarDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "time_slots": {
+    "title": "Time slots",
+    "category": "Booking",
+    "action": "Next appointments.",
+    "widget": "TimeslotsDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4279609732,
+    "radius": 20,
+    "dark": false
+  },
+  "guest_picker": {
+    "title": "Guest picker",
+    "category": "Travel",
+    "action": "Who is joining you?",
+    "widget": "GuestpickerDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "smart_search": {
+    "title": "Smart search",
+    "category": "Navigation",
+    "action": "Filter nearby places.",
+    "widget": "SmartsearchDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "review": {
+    "title": "Review",
+    "category": "Social",
+    "action": "Rate your experience.",
+    "widget": "ReviewDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "profile": {
+    "title": "Profile",
+    "category": "Social",
+    "action": "Public profile card.",
+    "widget": "ProfileDemo",
+    "photos": [
+      "editor"
+    ],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "chat_composer": {
+    "title": "Chat composer",
+    "category": "Social",
+    "action": "Preview a conversation.",
+    "widget": "ChatcomposerDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "notifications": {
+    "title": "Notifications",
+    "category": "Settings",
+    "action": "Control your alerts.",
+    "widget": "NotificationsDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "help_accordion": {
+    "title": "Help accordion",
+    "category": "Settings",
+    "action": "Frequently asked questions.",
+    "widget": "HelpaccordionDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "delete_dialog": {
+    "title": "Delete dialog",
+    "category": "Settings",
+    "action": "Confirm a sensitive action.",
+    "widget": "DeletedialogDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  },
+  "checklist": {
+    "title": "Checklist",
+    "category": "Productivity",
+    "action": "Finish setting up your account.",
+    "widget": "ChecklistDemo",
+    "photos": [],
+    "app": false,
+    "accent": 4285551853,
+    "radius": 20,
+    "dark": false
+  }
+}

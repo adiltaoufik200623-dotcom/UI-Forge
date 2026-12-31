@@ -1,0 +1,102 @@
+body {
+  background: #171716;
+  color: #f5f2e8;
+}
+header {
+  border-bottom: 1px solid #444;
+}
+.brand {
+  letter-spacing: -0.055em;
+  font-size: 28px;
+}
+main {
+  display: grid;
+  grid-template-columns: 38% 62%;
+  align-items: center;
+  min-height: 74svh;
+}
+.scene3d {
+  height: min(73svh, 56vw);
+  background: radial-gradient(ellipse, #ffffff1c, transparent 66%);
+}
+.tag i {
+  display: inline-block;
+  background: var(--hot);
+  border-radius: 50%;
+  height: 9px;
+  width: 9px;
+  margin-right: 9px;
+}
+h1 {
+  font-size: clamp(52px, 7vw, 120px);
+  margin: 24px 0 12px;
+  line-height: 0.95;
+  overflow-wrap: anywhere;
+}
+p {
+  font-size: 22px;
+  color: #a7a69d;
+}
+.controls {
+  margin: 38px 0 20px;
+}
+.controls button {
+  border-radius: 50px;
+  border: 1px solid #575650;
+  width: 54px;
+  height: 54px;
+  font-size: 21px;
+}
+.controls .play {
+  background: var(--hot);
+  color: #151514;
+  border: none;
+  width: 130px;
+  font-size: 16px;
+  font-weight: 600;
+}
+.speed {
+  border-bottom: 1px solid var(--hot);
+}
+#tracks {
+  padding-top: 38px;
+  border-top: 1px solid #555;
+}
+#tracks h2 {
+  margin-bottom: 26px;
+}
+#tracks button {
+  display: grid;
+  align-items: center;
+  width: 100%;
+  grid-template-columns: 8% 1fr 1fr 90px;
+  text-align: left;
+  padding: 22px 0;
+  border-top: 1px solid #444;
+}
+#tracks small:last-child {
+  text-align: right;
+}
+#tracks button[aria-pressed="true"] {
+  color: var(--hot);
+}
+@media (max-width: 740px) {
+  main {
+    display: flex;
+    flex-direction: column-reverse;
+    min-height: 0;
+    align-items: start;
+    padding-bottom: 55px;
+  }
+  .scene3d {
+    height: 84vw;
+    margin: 8px 0 30px;
+  }
+  #tracks button {
+    font-size: 13px;
+    grid-template-columns: 9% 1fr 25% 22%;
+  }
+  h1 {
+    font-size: 13vw;
+  }
+}

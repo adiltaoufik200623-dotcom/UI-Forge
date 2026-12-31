@@ -1,0 +1,83 @@
+:root {
+  --paper: #f0eae2;
+  --ink: #30211c;
+  --accent: #c29066;
+  --display: "Ligne Atelier";
+  --size: 11.23vw;
+}
+
+header {
+  position: absolute;
+  inset: 0 0 auto;
+  color: white;
+}
+.hero {
+  display: block;
+  min-height: clamp(640px, 63vw, 1080px);
+  color: white;
+}
+.visual,
+.visual:after {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+}
+.visual:after {
+  content: "";
+  background: linear-gradient(
+    #23171199,
+    transparent 30%,
+    #23171164 62%,
+    #231711a8
+  );
+}
+.copy {
+  position: absolute;
+  inset: auto 4% 5%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+}
+.copy h1 {
+  grid-area: 3/1/4/3;
+  text-transform: uppercase;
+  font-size: 20vw;
+  letter-spacing: -0.075em;
+  line-height: 0.84;
+  margin-top: 34px;
+}
+.copy small {
+  grid-column: 1/-1;
+}
+.copy .row {
+  justify-content: flex-end;
+  padding-bottom: 18px;
+}
+.copy p {
+  font-size: 18px;
+  margin: 0;
+}
+header .pill,
+.copy .cta {
+  background: white;
+  color: #24221c;
+}
+.choices,
+.choice {
+  border-radius: 0;
+}
+@media (max-width: 760px) {
+  .copy {
+    display: block;
+  }
+  .copy .row {
+    justify-content: flex-start;
+    margin-top: 23px;
+  }
+  .copy h1 {
+    margin: 22px 0;
+  }
+  .hero {
+    min-height: 75svh;
+  }
+}

@@ -1,0 +1,1 @@
+{"headings": ["City", "Coast", "Country"], "views": ["Compact", "Road", "Trail"], "choices": ["One day", "Two days", "Three days"], "details": ["Electric", "Hybrid", "Electric"], "rates": [100, 125, 150], "unit": "MAD ", "period": "day", "label": "Days", "kicker": "Sample garage", "start": "See options", "action": "Select a ride", "done": "Selection saved"}

@@ -1,0 +1,142 @@
+body {
+  background: #f9f9ff;
+  color: #211d35;
+}
+.board {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100svh;
+}
+aside {
+  margin: 20px;
+  background: radial-gradient(circle at 45% 35%, #e9e2ff, #a58af8);
+  border-radius: 32px;
+  padding: 3vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+.brand {
+  align-self: start;
+  font-size: 32px;
+}
+.scene3d {
+  height: 55svh;
+  min-height: 260px;
+}
+h1 {
+  font-size: clamp(34px, 4vw, 75px);
+  max-width: 11ch;
+  margin-top: 25px;
+}
+aside p {
+  margin-top: 12px;
+}
+main {
+  padding: 13vh 7vw 4vh;
+}
+h2 {
+  font-size: clamp(44px, 5vw, 82px);
+  margin: 18px 0 24px;
+}
+small {
+  color: #6e5ab0;
+}
+progress {
+  accent-color: #7750db;
+  flex: 1;
+  max-width: 100%;
+  height: 12px;
+}
+form {
+  display: flex;
+  gap: 10px;
+  border: 1px solid #d4cee3;
+  padding: 8px;
+  background: white;
+  border-radius: 18px;
+  margin-top: 36px;
+}
+form input {
+  min-width: 0;
+  flex: 1;
+  border: none;
+  background: none;
+  padding: 6px;
+}
+form button {
+  background: #7450da;
+  color: white;
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  font-size: 24px;
+}
+nav {
+  margin: 22px 0;
+  gap: 8px;
+}
+nav button {
+  padding: 7px 18px;
+  border-radius: 18px;
+}
+nav button[aria-pressed="true"] {
+  background: #ece5ff;
+  color: #5b2fc0;
+}
+article,
+label {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+article {
+  justify-content: space-between;
+  border-bottom: 1px solid #dcd9e7;
+  padding: 14px 0;
+}
+label span {
+  overflow-wrap: anywhere;
+}
+input[type="checkbox"] {
+  height: 20px;
+  width: 20px;
+  accent-color: #8164d4;
+  flex-shrink: 0;
+}
+input:checked + span {
+  text-decoration: line-through;
+  opacity: 0.64;
+}
+article button {
+  font-size: 24px;
+}
+footer {
+  font-size: 12px;
+  color: #655877;
+}
+@media (max-width: 720px) {
+  .board {
+    display: block;
+  }
+  aside {
+    padding: 24px;
+    margin: 12px;
+  }
+  .scene3d {
+    height: 55vw;
+    min-height: 170px;
+  }
+  main {
+    padding: 36px 6vw;
+  }
+  h1 {
+    max-width: none;
+    font-size: 26px;
+  }
+  aside p {
+    font-size: 13px;
+  }
+}

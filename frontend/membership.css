@@ -1,0 +1,61 @@
+.purchase{background:#f7f5f1;min-height:100svh;padding:32px 6vw;color:#201c19}
+.purchase header,.purchase header a,.purchase small,.purchase aside div,.purchase .secure,.purchase .total,.paid,.lock-cta{display:flex;align-items:center;gap:10px}
+.purchase header,.purchase .total{justify-content:space-between}
+.order-card{display:grid;grid-template-columns:1fr 1.18fr;max-width:980px;margin:7vh auto;background:white;border-radius:28px;box-shadow:0 24px 70px #37180012;overflow:hidden;animation:arrive .38s ease}
+.order-card aside,.order-card article{padding:clamp(24px,4vw,60px);min-width:0}
+.order-card aside{color:#fff;background:radial-gradient(ellipse at bottom left,#ac490e,transparent 56%),#211c19}
+.order-card h1{font-size:clamp(40px,5vw,72px);letter-spacing:-.065em;margin:48px 0 8px}
+.order-card h1 span,.purchase aside svg{color:#ff8a40}
+.order-card h2{font-size:30px;letter-spacing:-.05em;margin:28px 0}
+.order-card p{line-height:1.55;font-size:15px;margin:14px 0 24px;opacity:.8}
+.order-card aside div{margin:16px 0}
+.order-card strong{display:flex;gap:10px;align-items:baseline;font-size:38px;margin-top:56px}
+.order-card small{font-size:12px;letter-spacing:.06em}
+.methods{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.methods button,.purchase .secure{border:1px solid #dedbd7;padding:16px 8px;border-radius:14px;background:white;font-size:14px;transition:.2s}
+.methods svg{display:block;margin:0 auto 10px}
+.methods [aria-pressed=true]{border-color:#ed701d;background:#fff3e8;color:#963e01}
+.purchase .total{padding-top:22px;border-top:1px solid #ddd;margin-top:30px}
+.purchase .secure,.lock-cta{background:#211c19;color:white;width:100%;justify-content:center}
+.paid{margin:18vh auto;justify-content:center;font-size:24px;animation:arrive .55s ease}
+.lock-cta{border-radius:10px;padding:11px;margin-top:6px;font-size:14px;cursor:pointer}
+.shot:has(.premium) img{filter:brightness(.8)}
+.signed .user-initial img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.signed details{padding:14px 0;border-bottom:1px solid #ddd;font-size:14px;overflow-wrap:anywhere}
+.signed summary{cursor:pointer;font-weight:600}
+.signed details p,.signed details button{margin:10px 0;display:block}
+.signed details a,.signed .access-plan a{text-decoration:underline}
+@keyframes arrive{from{opacity:0;transform:translateY(12px)}}
+@media(max-width:760px){.order-card{grid-template-columns:1fr;margin:30px auto}.order-card h1,.order-card strong{margin-top:18px}.purchase{padding:22px 4vw}.order-card aside div{margin:8px 0;font-size:14px}}
+@media(prefers-reduced-motion:reduce){.order-card,.paid{animation:none}}
+.library .lock-cta{position:relative;z-index:1;background:#ffdfb4;color:#302014;width:calc(100% - 28px);margin:0 14px 15px;font-weight:600}
+.library .lock-cta:hover{background:#ffc07a}
+.purchase .order-card article{transform:none;border:none;border-radius:0}
+.purchase .order-card p{margin:14px 0 24px;font-size:15px;line-height:1.55}
+.purchase .order-card h2{font-size:clamp(24px,3vw,32px);margin:24px 0}
+.purchase .order-card h1{margin:30px 0 12px}
+.purchase .methods button{font-size:14px}
+.purchase header{position:static;background:none}
+dialog.purchase-dialog{padding:0;border:0;background:transparent;width:min(96vw,920px);max-width:920px;max-height:92svh;overflow:auto;color:#201c19}
+dialog.purchase-dialog::backdrop{background:#0f0c09b3;backdrop-filter:blur(4px)}
+dialog.purchase-dialog .order-card{margin:0;position:relative}
+dialog.purchase-dialog .purchase-close{position:absolute;top:14px;right:14px;z-index:2;width:36px;height:36px;border-radius:50%;border:1px solid #dedbd7;background:#fff;color:#201c19;display:grid;place-items:center;cursor:pointer}
+dialog.purchase-dialog .purchase-actions{display:grid;gap:10px;margin-top:16px}
+dialog.purchase-dialog .secure-secondary{background:#fff;color:#201c19;border:1px solid #dedbd7;width:100%;justify-content:center;display:flex;align-items:center;gap:10px;padding:14px 10px;border-radius:14px;font-size:14px;text-decoration:none}
+.preview-stage{display:grid;place-items:center;padding:clamp(16px,3vw,36px);overflow:auto;height:calc(100% - 64px);background:#121110;color:#fcf8f3}
+.preview-stage .preview-card{width:min(100%,960px);background:#1c1a18;border:1px solid #38332e;border-radius:18px;overflow:hidden}
+.preview-stage.narrow .preview-card{width:min(100%,390px)}
+.preview-stage .preview-card img{display:block;width:100%;height:auto;max-height:62svh;object-fit:cover;background:#231f1b}
+.preview-stage .preview-placeholder{display:grid;place-items:center;min-height:280px;background:linear-gradient(120deg,#201713,#6f3e29);color:#ffe1bd;font-size:28px;font-weight:600}
+.preview-stage .preview-caption{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;padding:18px 22px}
+.preview-stage .preview-caption p{margin:6px 0 0;opacity:.8;font-size:14px;max-width:60ch}
+.preview-stage .preview-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.preview-stage .preview-actions button,.preview-stage .preview-actions a{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;border:1px solid #49423a;background:#26221e;color:#fcf8f3;text-decoration:none;cursor:pointer;font-size:13px}
+.preview-stage .preview-actions button.primary{background:#ffbc80;color:#291807;border-color:#ffbc80;font-weight:600}
+.locked-demo-page{min-height:100svh;background:#121110;color:#fcf8f3;display:flex;flex-direction:column}
+.locked-demo-page .tools{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid #2b2723;background:#181614}
+.locked-demo-page .tools .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.locked-demo-page .tools button{display:inline-flex;align-items:center;gap:7px;padding:9px 13px;border-radius:9px;border:1px solid #49423a;background:#26221e;color:#fcf8f3;cursor:pointer;font-size:13px}
+.locked-demo-page .tools button.primary{background:#ffbc80;color:#291807;border-color:#ffbc80;font-weight:600}
+.locked-demo-page .preview-stage{flex:1;height:auto}
+dialog.purchase-dialog .methods>div{display:flex;flex-direction:column;align-items:center;gap:8px;border:1px solid #dedbd7;padding:14px 8px;border-radius:14px;background:#faf9f7;font-size:14px}

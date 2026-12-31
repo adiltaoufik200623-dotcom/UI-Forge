@@ -1,0 +1,14 @@
+{
+    "name":"ui-forge/auth",
+    "description":"UI Forge authentication API",
+    "require": {
+        "php": ">=8.2",
+        "ext-curl": "*",
+        "ext-pdo": "*",
+        "bacon/bacon-qr-code": "^3.0",
+        "firebase/php-jwt": "^7.0",
+        "phpmailer/phpmailer": "^7.0",
+        "spomky-labs/otphp": "^11.3"
+    },
+    "config": { "allow-plugins": false, "sort-packages": true }
+}

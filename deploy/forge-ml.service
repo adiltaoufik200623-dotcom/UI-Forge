@@ -1,0 +1,19 @@
+[Unit]
+Description=UI Forge catalogue classifier
+After=network.target
+
+[Service]
+User=forge
+Group=forge
+WorkingDirectory=/srv/forge/current
+ExecStart=/usr/bin/python3 -B machine-learning/api_texte.py
+Restart=always
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+PrivateTmp=true
+RestrictAddressFamilies=AF_INET AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

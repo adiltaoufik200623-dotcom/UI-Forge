@@ -1,0 +1,388 @@
+.ops {
+  --bg: #f7f8fb;
+  --fg: #1c1b29;
+  --card: white;
+  --line: #e6e6ee;
+  --muted: #66615b;
+  --accent: #212220;
+  --tint: #efede9;
+  grid-template-columns: 242px minmax(0, 1fr);
+  font-size: 14px;
+}
+.ops.night {
+  --bg: #101016;
+  --fg: #f4f3fa;
+  --card: #191921;
+  --line: #31313d;
+  --muted: #c4c1bd;
+  --accent: #ffbc80;
+  --tint: #333735;
+}
+.ops aside {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  background: var(--card);
+  border-right: 1px solid var(--line);
+  overflow: auto;
+  padding: 20px 13px;
+  gap: 3px;
+  scrollbar-width: thin;
+  color: var(--fg);
+}
+.ops aside h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 4px 9px 18px;
+  font-size: 21px;
+  letter-spacing: -0.8px;
+}
+.ops aside h2 svg {
+  color: #fff;
+  background: #19191c;
+  width: 32px;
+  height: 32px;
+  padding: 6px;
+  border-radius: 10px;
+}
+.ops aside small,
+.ops .modelCard small {
+  font: 600 10px/1.4 system-ui;
+  text-transform: uppercase;
+  color: var(--muted);
+  letter-spacing: 0.13em;
+  margin: 18px 12px 5px;
+}
+.ops aside button {
+  color: var(--muted);
+  font-size: 13px;
+  padding: 9px 11px;
+  font-weight: 520;
+  white-space: nowrap;
+  flex: none;
+  transition: background 0.18s;
+}
+.ops button[aria-pressed="true"],
+.ops button:hover {
+  background: var(--tint);
+  color: var(--accent);
+  box-shadow: none;
+}
+.ops button.accent {
+  color: white;
+  background: #212220;
+}
+.ops .work {
+  padding: 0 clamp(20px, 3vw, 54px) 70px;
+  width: 100%;
+
+  margin: auto;
+  align-self: start;
+  margin-top: 0;
+}
+.ops header.between {
+  margin: 0;
+  border-bottom: 1px solid var(--line);
+  padding: 16px 0;
+  justify-content: flex-start;
+  gap: 9px;
+}
+.ops header.between > button,
+.ops header.between > a {
+  background: transparent;
+  border: none;
+  padding: 9px;
+}
+.ops .crumb {
+  color: var(--muted);
+  font-size: 13px;
+  flex: 1;
+}
+.ops header.between > a.person {
+  color: white;
+  background: #19191c;
+  height: 36px;
+  width: 36px;
+  border-radius: 50%;
+  justify-content: center;
+  font-weight: 650;
+}
+.ops .global {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: min(285px, 27vw);
+}
+.ops .global > svg {
+  position: absolute;
+  left: 11px;
+  color: var(--muted);
+}
+.ops .global input {
+  padding-left: 37px;
+  width: 100%;
+}
+.ops .global > div {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 8;
+  display: grid;
+  max-height: 60vh;
+  overflow: auto;
+  background: var(--card);
+  box-shadow: 0 12px 36px #13102426;
+  border-radius: 12px;
+  padding: 6px;
+}
+.ops .global button {
+  border: none;
+}
+.ops h1 {
+  font-size: clamp(28px, 3vw, 38px);
+  margin: 28px 0 18px;
+}
+.ops h2 {
+  font-size: 17px;
+  letter-spacing: -0.035em;
+  margin: 10px 0;
+}
+.ops .tools {
+  gap: 7px;
+  margin: 16px 0;
+}
+.ops .tools > * {
+  max-width: 100%;
+  font-size: 13px;
+  padding: 8px 12px;
+}
+.ops .quiet,
+.ops .chartNote,
+.ops .insTiles span,
+.ops .insRow {
+  color: var(--muted);
+  font-size: 13px;
+}
+.ops .serviceDot {
+  margin-left: auto;
+  background: var(--tint);
+  color: var(--accent);
+  border-radius: 24px;
+  font-weight: 600;
+}
+.ops .insTiles,
+.ops .insGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 18px 0;
+}
+.ops .insGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.ops .insTiles > div,
+.ops .chart {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 2px 4px #11102a03;
+  padding: 20px;
+  min-width: 0;
+  overflow: auto;
+}
+.ops .insTiles span {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.ops .insTiles svg {
+  color: var(--accent);
+}
+.ops .insTiles strong {
+  display: block;
+  font-size: clamp(21px, 2vw, 32px);
+  letter-spacing: -0.045em;
+  margin-top: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.ops .insTiles > div:first-child {
+  background: #17181c;
+  color: white;
+  border: none;
+}
+.ops .insTiles > div:first-child :is(span, svg) {
+  color: white;
+}
+.ops .chartHead,
+.ops .insRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.ops .chartHead b {
+  font-size: 16px;
+  font-weight: 600;
+}
+.ops .chartHead strong {
+  font-size: 19px;
+}
+.ops .chartNote {
+  margin-top: 4px;
+}
+.ops .chart > svg {
+  width: 100%;
+  height: 156px;
+  margin: 12px 0;
+  overflow: visible;
+  cursor: crosshair;
+}
+.ops .chart h2 {
+  margin: 0 0 15px;
+}
+.ops .chart + .chart:not(.insGrid *) {
+  margin-top: 16px;
+}
+.ops .rankRow {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(76px, 1fr) 1.5fr auto;
+  gap: 12px;
+  padding: 8px 0;
+  font-size: 13px;
+}
+.ops .rankRow span:first-child {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ops .rankRow:hover {
+  color: var(--accent);
+}
+.ops .insRow {
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+  overflow-wrap: anywhere;
+}
+.ops .insRow span:first-child {
+  font-weight: 600;
+  color: var(--fg);
+}
+.ops .meter {
+  display: block;
+  overflow: hidden;
+  height: 9px;
+  border-radius: 1em;
+  background: var(--tint);
+}
+.ops .meter i {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  border-radius: inherit;
+}
+.ops table {
+  width: 100%;
+  font-size: 13px;
+  border-collapse: collapse;
+}
+.ops th {
+  text-align: left;
+  color: var(--muted);
+  font-weight: 550;
+  background: var(--bg);
+}
+.ops tbody tr:hover {
+  background: var(--bg);
+}
+.ops .detailPanel {
+  width: min(620px, 100%);
+  margin: 0;
+  overflow: auto;
+}
+@media (max-width: 1100px) {
+  .ops .insTiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ops .crumb,
+  .ops header.between > .consoleLibrary {
+    display: none;
+  }
+  .ops .global {
+    flex: 1;
+  }
+  .ops .insGrid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 760px) {
+  .ops,
+  .ops.compact {
+    display: block;
+  }
+  .ops aside {
+    height: auto;
+    position: relative;
+    flex-direction: row;
+    padding: 10px;
+  }
+  .ops aside small,
+  .ops aside h2,
+  .ops header.between > button:first-child {
+    display: none;
+  }
+  .ops .work {
+    padding: 0 14px 40px;
+  }
+  .ops .tools > * {
+    padding: 7px 9px;
+  }
+  .ops .insTiles,
+  .ops .insGrid {
+    gap: 10px;
+  }
+  .ops .insTiles > div,
+  .ops .chart {
+    padding: 14px;
+  }
+  .ops .insTiles span {
+    font-size: 12px;
+  }
+  .ops .insTiles strong {
+    font-size: 21px;
+  }
+  .ops .rankRow b {
+    font-size: 13px;
+  }
+  .ops .global input {
+    min-width: 0;
+  }
+  .ops .global > div {
+    min-width: 235px;
+  }
+
+  .ops .work > section {
+    padding: 12px;
+  }
+}
+.ops .insights .tools {
+  justify-content: flex-start;
+}
+.ops .insights > small {
+  display: block;
+  color: var(--muted);
+}
+@media (min-width: 1200px) {
+  .ops .modelCard + .insTiles {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+@media (min-width: 901px) and (max-width: 1140px) {
+  .forge-nav .link-list {
+    gap: 1em;
+    padding-inline: 1em;
+  }
+}

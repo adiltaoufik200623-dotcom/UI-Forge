@@ -1,0 +1,71 @@
+:root {
+  --paper: #f2f1ed;
+  --ink: #191919;
+  --accent: #fc5a32;
+  --display: "Drop 08";
+  --size: 20.86vw;
+}
+
+header {
+  background: #191919;
+  color: white;
+}
+header .pill {
+  background: #fff;
+  color: #161616;
+}
+.hero {
+  min-height: 0;
+  padding: 35px 0 0;
+  display: block;
+}
+.copy {
+  padding-inline: 5vw;
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  align-items: center;
+}
+.copy h1 {
+  font-size: 10vw;
+  font-weight: 810;
+  text-transform: uppercase;
+  grid-area: 1/1/3/2;
+}
+.copy small {
+  display: none;
+}
+.copy p {
+  margin: 5px 0 13px;
+}
+.visual {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 7px;
+  margin-top: 33px;
+  height: 36vw;
+}
+.visual img {
+  max-height: 36vw;
+}
+.numbers {
+  background: var(--accent);
+}
+.pill,
+.cta,
+.choice {
+  border-radius: 1px;
+}
+@media (max-width: 760px) {
+  .copy {
+    display: block;
+  }
+  .copy h1 {
+    font-size: 16vw;
+  }
+  .visual {
+    height: 61vw;
+  }
+  .visual img {
+    max-height: 61vw;
+  }
+}

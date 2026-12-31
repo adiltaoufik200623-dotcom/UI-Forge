@@ -1,0 +1,254 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  color-scheme: dark;
+  --fire: #ff9c64;
+  --line: #29292b;
+  background: #15101d;
+  color: #faf9f7;
+  font:
+    15px "Geist Variable",
+    sans-serif;
+  scroll-behavior: smooth;
+}
+.wrap {
+  width: min(88%, 1240px);
+  margin: auto;
+}
+button,
+input {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+}
+button,
+.actions,
+.row,
+.search,
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+button {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 9px;
+  transition: 0.22s;
+}
+button:hover {
+  color: var(--fire);
+}
+button svg,
+.search svg {
+  width: 17px;
+  height: 17px;
+}
+p {
+  color: #c4bac7;
+  line-height: 1.6;
+}
+.search,
+.primary {
+  border: 1px solid #363636;
+  border-radius: 9px;
+}
+button.primary {
+  background: var(--fire);
+  color: #130c08;
+  padding: 12px;
+}
+sup {
+  color: var(--fire);
+  font: 14px monospace;
+}
+.return {
+  margin: 48px auto 0;
+}
+.library {
+  padding: 44px 0 80px;
+}
+.row {
+  justify-content: space-between;
+}
+h2 {
+  font-size: 34px;
+  letter-spacing: -1.5px;
+  margin: 0;
+  font-weight: 550;
+}
+.search {
+  padding: 10px 14px;
+  color: #909095;
+  background: #121213;
+}
+input {
+  outline: none;
+  font-size: 14px;
+  width: 200px;
+}
+.search:focus-within {
+  border-color: var(--fire);
+}
+.filters {
+  margin: 22px 0;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.filters button {
+  color: #aaa;
+  padding: 7px 14px;
+  border-radius: 30px;
+}
+.filters button:hover,
+.filters button[aria-pressed="true"] {
+  background: #252526;
+  color: white;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(315px, 100%), 1fr));
+  gap: 20px;
+}
+article {
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+  transition: 0.3s;
+}
+article:hover {
+  border-color: #666;
+  transform: translateY(-4px);
+}
+article .row {
+  padding: 8px 12px;
+  border-top: 1px solid var(--line);
+}
+.title:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.pin {
+  position: relative;
+}
+.pin[aria-pressed="true"] svg {
+  fill: var(--fire);
+  color: var(--fire);
+}
+.preview {
+  height: 230px;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(#ffffff18 1px, transparent 1px) center/15px 15px,
+    #111113;
+}
+.p2 {
+  background: linear-gradient(
+    145deg,
+    #101015 22%,
+    #685686 46%,
+    #f29368 53%,
+    #411f27 62%,
+    #111
+  );
+}
+dialog {
+  width: min(94%, 680px);
+  background: #111;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 15px;
+  padding: 18px;
+}
+dialog::backdrop {
+  background: #000b;
+  backdrop-filter: blur(6px);
+}
+dialog .preview {
+  margin: 14px 0;
+}
+pre {
+  background: #080809;
+  padding: 14px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: #ffb58f;
+  line-height: 1.6;
+  max-height: 29vh;
+  overflow: auto;
+}
+@media (max-width: 600px) {
+  .library > .row {
+    align-items: start;
+    flex-direction: column;
+  }
+  .search,
+  input {
+    width: 100%;
+  }
+  .filters button {
+    padding: 7px 9px;
+  }
+  h2 {
+    font-size: 25px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+}
+.libraryTop {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  color: #dac9dc;
+}
+.libraryTop button,
+.return {
+  font:
+    11px "IBM Plex Mono",
+    monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.library h2 {
+  font:
+    400 44px "Bodoni Moda",
+    serif;
+}
+.library {
+  min-height: 100svh;
+}
+.library .filters button[aria-pressed="true"] {
+  background: #fff2ed;
+  color: #1c1620;
+}
+.library .search,
+.library article {
+  background: #1d1725;
+  border-color: #fff1fb22;
+}
+.library .filters button:hover {
+  color: #fff;
+}
+.library article:hover {
+  border-color: #ffae9daa;
+}
+@media (max-width: 600px) {
+  .library h2 {
+    font-size: 34px;
+  }
+  .libraryTop button {
+    padding: 0;
+  }
+}

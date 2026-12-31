@@ -1,0 +1,20 @@
+[Unit]
+Description=UI Forge MiniLM embeddings
+After=network.target
+
+[Service]
+User=forge
+Group=forge
+WorkingDirectory=/srv/forge/current
+Environment=HOME=/srv/forge TOKENIZERS_PARALLELISM=false
+ExecStart=/srv/forge/.local/share/ui-forge/vectors/env312/bin/python -B machine-learning/studio_vectors.py
+Restart=always
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+PrivateTmp=true
+RestrictAddressFamilies=AF_INET AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

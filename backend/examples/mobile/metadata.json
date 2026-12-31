@@ -1,0 +1,15 @@
+{
+  "title": "Apex",
+  "category": "Car rental",
+  "action": "Select a ride",
+  "widget": "ApexDemo",
+  "photos": [
+    "car",
+    "porsche",
+    "drive"
+  ],
+  "app": true,
+  "accent": 4293064798,
+  "radius": 16,
+  "dark": true
+}

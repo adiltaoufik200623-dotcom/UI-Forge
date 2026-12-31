@@ -1,0 +1,63 @@
+name: Public edition
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: gd, mbstring, pdo_mysql, pdo_sqlite, curl, zip, xmlwriter
+          tools: composer
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.24.4'
+          channel: stable
+      - name: Check public files and PHP
+        run: |
+          python tests/public-release.py
+          composer install -d backend --no-plugins --no-scripts --no-interaction
+          composer audit -d backend --locked
+          find backend tests database -name '*.php' ! -path 'backend/vendor/*' -print0 | xargs -0 -n1 php -l
+          php tests/production.php
+          node tests/popup.mjs
+      - name: Reproduce ML validation
+        run: |
+          pip install -r machine-learning/requirements.txt
+          python -B machine-learning/verify.py
+      - name: Web
+        working-directory: frontend
+        run: |
+          npm ci
+          npm audit
+          npm run build
+          npx playwright install --with-deps chromium
+          node tests/accounts.mjs
+          node tests/smoke.mjs
+      - name: Flutter
+        working-directory: mobile
+        run: |
+          flutter pub get
+          flutter analyze
+          flutter test
+          flutter build web --pwa-strategy=none --no-web-resources-cdn --base-href /mobile/
+      - name: Validate release and run the isolated stack
+        run: |
+          python tests/mobile-build.py
+          export DB_PASSWORD="$(openssl rand -hex 24)"
+          docker compose up --build --wait --wait-timeout 180
+          trap 'docker compose down' EXIT
+          curl -fsS http://127.0.0.1:3097/api/site >/dev/null
+          node tests/routes.mjs

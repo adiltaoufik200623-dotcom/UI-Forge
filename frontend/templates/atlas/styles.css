@@ -1,0 +1,141 @@
+body {
+  background: #060911;
+  color: #fbf1df;
+}
+.sky {
+  background:
+    radial-gradient(at 70% 21%, #273448, transparent 37%),
+    radial-gradient(#fff5 0.7px, transparent 1px) 3px 9px/91px 73px,
+    radial-gradient(#fff4 0.8px, transparent 1px) 15px 24px/137px 97px;
+}
+.brand {
+  font: 20px Georgia;
+  letter-spacing: 0.2em;
+}
+header {
+  border-bottom: 1px solid #eee3;
+}
+main {
+  position: relative;
+  height: calc(100svh - 100px);
+  min-height: 470px;
+}
+.heading {
+  position: absolute;
+  top: 26%;
+  left: 2%;
+  pointer-events: none;
+  z-index: 1;
+}
+h1 {
+  font: normal 10vw/0.95 Georgia;
+  letter-spacing: -0.065em;
+  margin: 22px 0;
+}
+small {
+  color: #d5bc93;
+}
+main .scene3d {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 66%;
+  height: 92%;
+}
+nav,
+.control {
+  position: absolute;
+  bottom: 6%;
+  display: flex;
+  gap: 22px;
+}
+.control {
+  right: 0;
+  gap: 8px;
+}
+nav button {
+  opacity: 0.53;
+  border-bottom: 1px solid transparent;
+  padding: 8px 0;
+}
+nav button[aria-pressed="true"] {
+  opacity: 1;
+  border-color: #fc9;
+}
+.control button {
+  border-radius: 50%;
+  border: 1px solid #eee6;
+  width: 44px;
+  height: 44px;
+}
+#facts {
+  padding-block: 70px;
+  border-top: 1px solid #eee3;
+}
+h2 {
+  margin: 20px 0;
+}
+p {
+  font-size: 20px;
+  color: #b7c1cf;
+  max-width: 60ch;
+}
+.readings {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 50px;
+}
+article {
+  padding-top: 23px;
+  border-top: 1px solid #eee3;
+}
+article b {
+  display: block;
+  font: 32px Georgia;
+  margin: 18px 0;
+}
+article button {
+  font-size: 14px;
+  text-decoration: underline;
+}
+@media (max-width: 760px) {
+  .heading {
+    top: 6%;
+    left: 0;
+  }
+  main {
+    height: 75svh;
+    min-height: 560px;
+  }
+  main .scene3d {
+    width: 100%;
+    top: 22%;
+    height: 60%;
+  }
+  h1 {
+    font-size: 20vw;
+    margin: 10px 0;
+  }
+  .readings {
+    grid-template-columns: 1fr;
+  }
+  nav {
+    gap: 15px;
+    bottom: 3%;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .control {
+    top: 9%;
+    bottom: auto;
+    gap: 3px;
+  }
+  .control button {
+    width: 30px;
+    height: 30px;
+  }
+  .brand {
+    font-size: 16px !important;
+  }
+}

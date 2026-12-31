@@ -1,0 +1,57 @@
+:root {
+  --paper: #111111;
+  --ink: #faf7f1;
+  --accent: #e87031;
+  --display: "Raw Type";
+  --size: 18.25vw;
+}
+
+header {
+  position: absolute;
+  inset: 0 0 auto;
+  color: white;
+}
+.hero {
+  min-height: clamp(660px, 64vw, 940px);
+  display: flex;
+  align-items: end;
+  color: white;
+}
+.visual,
+.visual:after {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+}
+.visual img {
+  filter: grayscale(1);
+  object-position: 50% 37%;
+}
+.visual:after {
+  content: "";
+  background: linear-gradient(transparent 30%, #080808cb);
+}
+.copy h1 {
+  font-size: clamp(86px, 14vw, 245px);
+  text-transform: uppercase;
+}
+.copy p {
+  margin: 16px 0;
+  max-width: none;
+}
+.numbers,
+.action {
+  background: white;
+  color: #121212;
+}
+.numbers {
+  border: 0;
+}
+.choice {
+  border-radius: 0;
+}
+@media (max-width: 760px) {
+  .copy h1 {
+    font-size: 17vw;
+  }
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="330" viewBox="0 0 1280 330" role="img" aria-label="UI Forge — Software engineering project">
+<rect width="1280" height="330" rx="24" fill="#151515"/>
+<g fill="#ffad68" transform="translate(38 45) scale(4.6)"><path d="M12 9H34L30 15H8ZM11 18H27L23 24H7ZM10 27H17L6 34Z"/></g>
+<g font-family="Arial,sans-serif" fill="#faf7ef"><text x="235" y="181" font-weight="600" font-size="112" letter-spacing="-6">UI Forge</text><text x="241" y="240" font-size="28" fill="#dbd7ce">Web components, Flutter templates and AI tools</text></g>
+<g fill="none" stroke="#ffad68" stroke-width="4" transform="translate(1065 165) rotate(-30)"><ellipse rx="175" ry="65"/><ellipse rx="175" ry="65" transform="rotate(20)"/><ellipse rx="175" ry="65" transform="rotate(40)"/><ellipse rx="175" ry="65" transform="rotate(60)"/><ellipse rx="175" ry="65" transform="rotate(80)"/><ellipse rx="175" ry="65" transform="rotate(100)"/><circle r="20" fill="#ffad68"/></g></svg>

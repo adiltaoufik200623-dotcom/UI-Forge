@@ -1,0 +1,58 @@
+:root {
+  --paper: #f7f2e9;
+  --ink: #17283e;
+  --accent: #bc9a5a;
+  --display: "Bennani & Co.";
+  --size: 11.23vw;
+}
+
+header {
+  border-bottom: 1px solid var(--rule);
+}
+.visual img {
+  border-radius: 20px;
+}
+.copy small {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: bold;
+}
+.copy small:before {
+  content: "";
+  background: var(--accent);
+  width: 9px;
+  height: 9px;
+  border-radius: 100%;
+}
+.hero {
+  grid-template-columns: 47fr 53fr;
+}
+.copy h1 {
+  font-size: clamp(58px, 7vw, 150px);
+}
+.numbers {
+  padding-block: 42px;
+}
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .copy h1 {
+    font-size: 13vw;
+  }
+}
+
+.copy h1,
+.logo {
+  font: 400 clamp(56px, 6.8vw, 140px) / 0.95 Georgia;
+  letter-spacing: -0.06em;
+}
+.logo {
+  font-size: 24px;
+}
+.pill,
+.cta,
+.visual img {
+  border-radius: 0;
+}

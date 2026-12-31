@@ -1,0 +1,69 @@
+:root {
+  --paper: #f1f3fb;
+  --ink: #191e44;
+  --accent: #7667f5;
+  --display: "Stackbase";
+  --size: 16.22vw;
+}
+
+.hero {
+  background: radial-gradient(
+    ellipse at 75% 50%,
+    color-mix(in srgb, var(--accent) 32%, transparent),
+    transparent 48%
+  );
+  padding-block: 45px 60px;
+}
+.phone {
+  justify-self: center;
+  width: min(324px, 77vw);
+  padding: 20px;
+  background: #fff;
+  color: #16171c;
+  border: 8px solid #202121;
+  outline: 2px solid #757578;
+  border-radius: 45px;
+  box-shadow: 0 24px 57px #25262b44;
+}
+.phone:before {
+  content: "";
+  width: 80px;
+  height: 18px;
+  display: block;
+  background: #17171a;
+  margin: -8px auto 26px;
+  border-radius: 30px;
+}
+.phone h3 {
+  font-size: 30px;
+  margin: 11px 0;
+}
+.phone img {
+  height: 204px;
+  border-radius: 15px;
+  margin: 18px 0;
+}
+.phone p {
+  border-top: 1px solid #1515151f;
+  padding: 15px 0;
+  font-size: 14px;
+}
+.phone p span {
+  float: right;
+}
+.phone .chip {
+  width: 100%;
+  margin-top: 15px;
+  background: var(--ink);
+  color: var(--paper);
+}
+h1 {
+  font-weight: 650;
+}
+
+.phone {
+  transform: rotate(6deg);
+}
+.copy .cta {
+  border-radius: 8px;
+}

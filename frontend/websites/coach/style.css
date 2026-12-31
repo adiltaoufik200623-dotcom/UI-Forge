@@ -1,0 +1,46 @@
+:root {
+  --paper: #eee6da;
+  --ink: #302a20;
+  --accent: #f2ca8b;
+  --display: "The Practice";
+  --size: 12.17vw;
+}
+
+.hero {
+  background: radial-gradient(ellipse at center, #ffffff93, transparent);
+  grid-template-columns: 51fr 49fr;
+  padding-inline: 9vw;
+}
+.visual img {
+  border-radius: 100vw 100vw 4px 4px;
+}
+.copy h1 {
+  font: 400 clamp(59px, 7vw, 125px) / 0.99 Georgia;
+  letter-spacing: -0.06em;
+}
+h2,
+.logo {
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+.numbers {
+  justify-content: space-around;
+  background: #00000008;
+}
+.action {
+  max-width: 1240px;
+  margin: auto;
+}
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding-inline: 6vw;
+  }
+  .copy .row {
+    justify-content: center;
+  }
+  .copy p {
+    margin-inline: auto;
+  }
+}

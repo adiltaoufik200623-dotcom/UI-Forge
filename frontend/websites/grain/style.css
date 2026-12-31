@@ -1,0 +1,69 @@
+:root {
+  --paper: #eac9a1;
+  --ink: #412115;
+  --accent: #d16232;
+  --display: "Grain Lab";
+  --size: 16.22vw;
+}
+
+.hero {
+  padding-top: 12px;
+  gap: 0;
+  grid-template-columns: 43fr 57fr;
+}
+.visual {
+  order: -1;
+  aspect-ratio: 1;
+  height: auto;
+  max-width: 100%;
+  margin-right: 2vw;
+}
+.visual img {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 10px solid var(--accent);
+}
+h1,
+h2,
+.logo {
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-style: italic;
+}
+.copy {
+  padding-left: 3vw;
+}
+.copy h1 {
+  font-size: 9vw;
+}
+.numbers {
+  background: var(--ink);
+  color: var(--paper);
+}
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .visual {
+    order: 1;
+  }
+  .copy h1 {
+    font-size: 16vw;
+  }
+  .copy {
+    padding: 0;
+  }
+}
+
+@media (min-width: 761px) {
+  .hero {
+    grid-template-columns: 56fr 44fr;
+  }
+  .visual {
+    order: 1;
+  }
+  .copy {
+    padding-left: 0;
+  }
+}

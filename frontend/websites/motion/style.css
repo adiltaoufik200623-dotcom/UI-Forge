@@ -1,0 +1,54 @@
+:root {
+  --paper: #171918;
+  --ink: #fdfdf9;
+  --accent: #d2f641;
+  --display: "Motion Club";
+  --size: 13.27vw;
+}
+
+header {
+  border-bottom: 1px solid var(--rule);
+}
+.visual {
+  height: clamp(480px, 50vw, 800px);
+}
+.visual img {
+  clip-path: polygon(13% 0, 100% 0, 87% 100%, 0% 100%);
+  filter: saturate(0.75);
+}
+.visual:after {
+  position: absolute;
+  content: "";
+  width: 10%;
+  height: 64%;
+  background: var(--accent);
+  right: -3%;
+  bottom: 0;
+  transform: skew(-8deg);
+}
+h1 {
+  font: italic 1000 clamp(70px, 9.3vw, 164px) / 0.83 Arial;
+  letter-spacing: -0.078em;
+  text-transform: uppercase;
+}
+.numbers,
+.copy .cta {
+  color: #15191b;
+  background: var(--accent);
+}
+.numbers span {
+  text-transform: uppercase;
+  font-weight: 800;
+}
+.cta,
+.pill {
+  border-radius: 1px;
+}
+@media (max-width: 760px) {
+  .visual {
+    height: 88vw;
+  }
+  h1 {
+    font-size: 15vw;
+  }
+}

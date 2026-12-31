@@ -1,0 +1,422 @@
+[
+  {
+    "slug": "loud",
+    "name": "Loudly®",
+    "category": "Agency",
+    "format": "burst",
+    "feature": "quote",
+    "summary": "Identity, strategy and campaigns for brands that want to be remembered.",
+    "brief": "Sélectionner des services, additionner le devis et télécharger son détail.",
+    "photos": {
+      "editor": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce",
+      "working": "https://images.unsplash.com/photo-1552664730-d307ca884978",
+      "gallery": "https://images.unsplash.com/photo-1531058020387-3be344556be6"
+    }
+  },
+  {
+    "slug": "relay",
+    "name": "Relay HQ",
+    "category": "SaaS",
+    "format": "panel",
+    "feature": "seats",
+    "summary": "Give every client a shared view of milestones, decisions and progress. Start with a team of any size.",
+    "brief": "Calculer le prix selon le nombre de membres, la formule et la facturation annuelle ou mensuelle.",
+    "photos": {
+      "team": "https://images.unsplash.com/photo-1522071820081-009f0129c71c",
+      "office": "https://images.unsplash.com/photo-1521737711867-e3b97375f902",
+      "working": "https://images.unsplash.com/photo-1552664730-d307ca884978"
+    }
+  },
+  {
+    "slug": "olea",
+    "name": "Olea Spa",
+    "category": "Wellness",
+    "format": "full",
+    "feature": "book",
+    "summary": "Unhurried treatments, warm oils and quiet rooms in the heart of the medina.",
+    "brief": "Choisir une prestation, une date et une heure. Générer un rappel au format iCalendar sans confirmer de réservation.",
+    "photos": {
+      "spa": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874",
+      "stones": "https://images.unsplash.com/photo-1540555700478-4be289fbecef",
+      "flower": "https://images.unsplash.com/photo-1490750967868-88aa4486c946"
+    }
+  },
+  {
+    "slug": "ligne",
+    "name": "Ligne Atelier",
+    "category": "Architecture",
+    "format": "giant",
+    "feature": "folio",
+    "summary": "We restore houses and design warm, open interiors for the way people live today.",
+    "brief": "Ouvrir les projets en grand avec légende, navigation et fermeture au clavier.",
+    "photos": {
+      "room": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0",
+      "interior": "https://images.unsplash.com/photo-1600210492493-0946911123ea",
+      "loft": "https://images.unsplash.com/photo-1600607688969-a5bfcd646154"
+    }
+  },
+  {
+    "slug": "nadir",
+    "name": "Nadir Studio",
+    "category": "Education",
+    "format": "poster",
+    "feature": "learn",
+    "summary": "Learn UI design by rebuilding a product from the first sketch to the final prototype.",
+    "brief": "Ouvrir les modules du cours et suivre les leçons terminées sur une barre de progression.",
+    "photos": {
+      "portrait": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d",
+      "desk": "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
+      "code": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4"
+    }
+  },
+  {
+    "slug": "stridewear",
+    "name": "Drop 08",
+    "category": "E-commerce",
+    "format": "catalog",
+    "feature": "shop",
+    "summary": "Independent street essentials, selected for life between the track and the city.",
+    "brief": "Ajouter des articles au panier, ajuster les quantités et exporter la sélection en DH.",
+    "photos": {
+      "shoes": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+      "clothes": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b",
+      "bag": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa"
+    }
+  },
+  {
+    "slug": "marin",
+    "name": "Marin House",
+    "category": "Hospitality",
+    "format": "full",
+    "feature": "stay",
+    "summary": "Wake up to breakfast on the terrace. Stay for the long afternoons by the pool.",
+    "brief": "Comparer les hébergements et calculer le séjour selon la durée et le nombre de chambres.",
+    "photos": {
+      "hotel": "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "pool": "https://images.unsplash.com/photo-1571896349842-33c89424de2d",
+      "room": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0"
+    }
+  },
+  {
+    "slug": "harbor",
+    "name": "Harbor Homes",
+    "category": "Real estate",
+    "format": "split",
+    "feature": "property",
+    "summary": "Explore homes with sunlit rooms and outdoor space. See what fits your budget.",
+    "brief": "Filtrer les logements par budget et exporter les propriétés retenues.",
+    "photos": {
+      "house": "https://images.unsplash.com/photo-1613490493576-7fde63acd811",
+      "home": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+      "wall": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
+    }
+  },
+  {
+    "slug": "field",
+    "name": "Field Notes",
+    "category": "Editorial",
+    "format": "editorial",
+    "feature": "articles",
+    "summary": "A collection of slow journeys through high passes, green valleys and open roads.",
+    "brief": "Parcourir trois articles illustrés avec un index et une navigation séquentielle.",
+    "photos": {
+      "outdoor": "https://images.unsplash.com/photo-1469474968028-56623f02e42e",
+      "travel": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1",
+      "print": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+    }
+  },
+  {
+    "slug": "safran",
+    "name": "Safran",
+    "category": "Restaurant",
+    "format": "circle",
+    "feature": "menu",
+    "summary": "Order a small plate or plan a shared dinner. Each dish follows the seasons.",
+    "brief": "Composer une commande de restaurant en modifiant les quantités. Calculer et enregistrer son total.",
+    "photos": {
+      "pasta": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601",
+      "bowl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd",
+      "bread": "https://images.unsplash.com/photo-1509440159596-0249088772ff"
+    }
+  },
+  {
+    "slug": "ray",
+    "name": "Ray Solar",
+    "category": "Energy",
+    "format": "sky",
+    "feature": "solar",
+    "summary": "See how a rooftop solar installation could change your monthly electricity bill.",
+    "brief": "Comparer les économies et les durées de retour sur investissement de trois installations solaires fictives.",
+    "photos": {
+      "sun": "https://images.unsplash.com/photo-1509391366360-2e959784a276",
+      "home": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+      "wind": "https://images.unsplash.com/photo-1466611653911-95081537e5b7"
+    }
+  },
+  {
+    "slug": "coach",
+    "name": "The Practice",
+    "category": "Coaching",
+    "format": "arch",
+    "feature": "book",
+    "summary": "Plan your next step with a private working session for founders and team leads.",
+    "brief": "Choisir une prestation, une date et une heure. Générer un rappel au format iCalendar sans confirmer de réservation.",
+    "photos": {
+      "teacher": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+      "meeting": "https://images.unsplash.com/photo-1556761175-b413da4baf72",
+      "office": "https://images.unsplash.com/photo-1521737711867-e3b97375f902"
+    }
+  },
+  {
+    "slug": "raw",
+    "name": "Raw Type",
+    "category": "Portfolio",
+    "format": "mono",
+    "feature": "folio",
+    "summary": "Selected identities and campaigns by a multidisciplinary designer based in Rabat.",
+    "brief": "Ouvrir les projets en grand avec légende, navigation et fermeture au clavier.",
+    "photos": {
+      "man": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e",
+      "art": "https://images.unsplash.com/photo-1547891654-e66ed7ebb968",
+      "style": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b"
+    }
+  },
+  {
+    "slug": "serein",
+    "name": "Serein",
+    "category": "E-commerce",
+    "format": "lean",
+    "feature": "shop",
+    "summary": "A simple shelf of considered essentials for a quiet morning routine.",
+    "brief": "Ajouter des articles au panier, ajuster les quantités et exporter la sélection en DH.",
+    "photos": {
+      "cream": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b",
+      "skincare": "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8",
+      "perfume": "https://images.unsplash.com/photo-1541643600914-78b084683601"
+    }
+  },
+  {
+    "slug": "loop",
+    "name": "Loop Courts",
+    "category": "Sports",
+    "format": "phone",
+    "feature": "book",
+    "summary": "Choose a surface, pick an hour and add a practice session to your calendar.",
+    "brief": "Choisir une prestation, une date et une heure. Générer un rappel au format iCalendar sans confirmer de réservation.",
+    "photos": {
+      "tennis2": "https://images.unsplash.com/photo-1530915365347-e35b749a0381",
+      "ball": "https://images.unsplash.com/photo-1593766788306-28561086694e",
+      "run": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5"
+    }
+  },
+  {
+    "slug": "tala",
+    "name": "Tala Health",
+    "category": "Healthcare",
+    "format": "split",
+    "feature": "book",
+    "summary": "Meet our practice and prepare your visit. Choose a service and save a time reminder privately.",
+    "brief": "Choisir une prestation, une date et une heure. Générer un rappel au format iCalendar sans confirmer de réservation.",
+    "photos": {
+      "doctor": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2",
+      "clinic": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d",
+      "dentist": "https://images.unsplash.com/photo-1606811971618-4486d14f3f99"
+    }
+  },
+  {
+    "slug": "campus",
+    "name": "Campus Club",
+    "category": "Education",
+    "format": "burst",
+    "feature": "learn",
+    "summary": "Start your first web project with three short lessons on markup, styling and React.",
+    "brief": "Ouvrir les modules du cours et suivre les leçons terminées sur une barre de progression.",
+    "photos": {
+      "student": "https://images.unsplash.com/photo-1523240795612-9a054b0db644",
+      "laptop": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853",
+      "team": "https://images.unsplash.com/photo-1522071820081-009f0129c71c"
+    }
+  },
+  {
+    "slug": "motion",
+    "name": "Motion Club",
+    "category": "Sports",
+    "format": "slant",
+    "feature": "book",
+    "summary": "Choose a training session that fits your week. Come solo or join the next running crew.",
+    "brief": "Choisir une prestation, une date et une heure. Générer un rappel au format iCalendar sans confirmer de réservation.",
+    "photos": {
+      "trainer": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438",
+      "fitness": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48",
+      "run": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5"
+    }
+  },
+  {
+    "slug": "dossier",
+    "name": "Dossier",
+    "category": "Business",
+    "format": "editorial",
+    "feature": "jobs",
+    "summary": "Search a selection of open roles across product, design and engineering. Save your shortlist.",
+    "brief": "Rechercher les offres par ville ou poste et télécharger une sélection.",
+    "photos": {
+      "office": "https://images.unsplash.com/photo-1521737711867-e3b97375f902",
+      "team": "https://images.unsplash.com/photo-1522071820081-009f0129c71c",
+      "working": "https://images.unsplash.com/photo-1552664730-d307ca884978"
+    }
+  },
+  {
+    "slug": "ratio",
+    "name": "Ratio",
+    "category": "Finance",
+    "format": "panel",
+    "feature": "loan",
+    "summary": "Estimate your monthly loan payment, total cost and interest before comparing offers.",
+    "brief": "Simuler la mensualité et les intérêts à taux fixe selon le capital, la durée et le type de crédit.",
+    "photos": {
+      "bridge": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab",
+      "desk": "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
+      "office": "https://images.unsplash.com/photo-1521737711867-e3b97375f902"
+    }
+  },
+  {
+    "slug": "kin",
+    "name": "Kin Works",
+    "category": "Nonprofit",
+    "format": "full",
+    "feature": "impact",
+    "summary": "Explore the difference local support can make to schools, shared gardens and neighbourhood kitchens.",
+    "brief": "Afficher trois équivalences d’un montant de soutien avec des prix unitaires fictifs.",
+    "photos": {
+      "help": "https://images.unsplash.com/photo-1559027615-cd4628902d4a",
+      "plant": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b",
+      "community": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c"
+    }
+  },
+  {
+    "slug": "atlasguide",
+    "name": "Slow Atlas",
+    "category": "Travel",
+    "format": "sky",
+    "feature": "stay",
+    "summary": "Choose a base in Morocco and budget for the next chapter of your trip.",
+    "brief": "Comparer les hébergements et calculer le séjour selon la durée et le nombre de chambres.",
+    "photos": {
+      "outdoor": "https://images.unsplash.com/photo-1469474968028-56623f02e42e",
+      "maroc": "https://images.unsplash.com/photo-1539020140153-e479b8c22e70",
+      "sand": "https://images.unsplash.com/photo-1509316785289-025f5b846b35"
+    }
+  },
+  {
+    "slug": "mille",
+    "name": "Mille",
+    "category": "Events",
+    "format": "arch",
+    "feature": "rsvp",
+    "summary": "We are getting married. Join us for a garden ceremony, dinner and a night under the stars.",
+    "brief": "Présenter le programme de mariage et créer un fichier de réponse local personnalisé.",
+    "photos": {
+      "wedding": "https://images.unsplash.com/photo-1519741497674-611481863552",
+      "flower": "https://images.unsplash.com/photo-1490750967868-88aa4486c946",
+      "dinner": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4"
+    }
+  },
+  {
+    "slug": "sout",
+    "name": "Sout FM",
+    "category": "Events",
+    "format": "poster",
+    "feature": "agenda",
+    "summary": "Three stages of live sets and conversations in Casablanca. Save a programme for the night.",
+    "brief": "Créer et filtrer un programme de concerts par sélection personnelle.",
+    "photos": {
+      "event": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3",
+      "music": "https://images.unsplash.com/photo-1511379938547-c1f69419868d",
+      "podcast": "https://images.unsplash.com/photo-1478737270239-2f02b77fc618"
+    }
+  },
+  {
+    "slug": "casaform",
+    "name": "Casaform",
+    "category": "Architecture",
+    "format": "lean",
+    "feature": "quote",
+    "summary": "We design quiet places with tactile materials, from the first floor plan to furniture and lighting.",
+    "brief": "Sélectionner des services, additionner le devis et télécharger son détail.",
+    "photos": {
+      "loft": "https://images.unsplash.com/photo-1600607688969-a5bfcd646154",
+      "room": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0",
+      "studio": "https://images.unsplash.com/photo-1497366754035-f200968a6e72"
+    }
+  },
+  {
+    "slug": "forma-law",
+    "name": "Bennani & Co.",
+    "category": "Business",
+    "format": "split",
+    "feature": "faq",
+    "summary": "Explore our services and prepare a list of documents for your first meeting.",
+    "brief": "Présenter les domaines du cabinet et exporter une liste indicative de documents par sujet.",
+    "photos": {
+      "law": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f",
+      "bridge": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab",
+      "meeting": "https://images.unsplash.com/photo-1556761175-b413da4baf72"
+    }
+  },
+  {
+    "slug": "grain",
+    "name": "Grain Lab",
+    "category": "Restaurant",
+    "format": "circle",
+    "feature": "menu",
+    "summary": "A small morning menu of coffee, slow-fermented bread and fresh market bowls.",
+    "brief": "Composer une commande de restaurant en modifiant les quantités. Calculer et enregistrer son total.",
+    "photos": {
+      "coffee": "https://images.unsplash.com/photo-1442512595331-e89e73853f31",
+      "bread": "https://images.unsplash.com/photo-1509440159596-0249088772ff",
+      "bowl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd"
+    }
+  },
+  {
+    "slug": "haven",
+    "name": "Haven",
+    "category": "Wellness",
+    "format": "giant",
+    "feature": "book",
+    "summary": "Find a class, slow your breath and stretch into a new week.",
+    "brief": "Choisir une prestation, une date et une heure. Générer un rappel au format iCalendar sans confirmer de réservation.",
+    "photos": {
+      "yoga": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b",
+      "stones": "https://images.unsplash.com/photo-1540555700478-4be289fbecef",
+      "outdoor": "https://images.unsplash.com/photo-1469474968028-56623f02e42e"
+    }
+  },
+  {
+    "slug": "stack",
+    "name": "Stackbase",
+    "category": "SaaS",
+    "format": "phone",
+    "feature": "seats",
+    "summary": "Collect feedback and organise release notes with your whole team in one place.",
+    "brief": "Calculer le prix selon le nombre de membres, la formule et la facturation annuelle ou mensuelle.",
+    "photos": {
+      "app": "https://images.unsplash.com/photo-1551650975-87deedd944c3",
+      "code": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4",
+      "desk": "https://images.unsplash.com/photo-1497366811353-6870744d04b2"
+    }
+  },
+  {
+    "slug": "selma",
+    "name": "Selma Editions",
+    "category": "Portfolio",
+    "format": "slant",
+    "feature": "folio",
+    "summary": "A visual diary of the people, colours and objects that shape a city.",
+    "brief": "Ouvrir les projets en grand avec légende, navigation et fermeture au clavier.",
+    "photos": {
+      "lady": "https://images.unsplash.com/photo-1534528741775-53994a69daeb",
+      "editor": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce",
+      "garden": "https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5"
+    }
+  }
+]

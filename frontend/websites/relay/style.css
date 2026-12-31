@@ -1,0 +1,71 @@
+:root {
+  --paper: #eef1fe;
+  --ink: #142146;
+  --accent: #4d56ec;
+  --display: "Relay HQ";
+  --size: 18.25vw;
+}
+
+.hero {
+  padding-top: 60px;
+  background: radial-gradient(
+    circle at 80% 50%,
+    color-mix(in srgb, var(--accent) 28%, transparent),
+    transparent 45%
+  );
+}
+.mock {
+  background: #fff;
+  color: #202034;
+  border-radius: 22px;
+  box-shadow: 0 30px 80px #1219332b;
+  border: 1px solid #ffffffaa;
+  transform: rotate(-4deg);
+  padding: clamp(20px, 2.8vw, 50px);
+  position: relative;
+}
+.mock header {
+  padding: 0 0 25px;
+  min-height: 0;
+}
+.mock strong {
+  font-size: clamp(25px, 3.4vw, 58px);
+}
+.mock figure {
+  display: flex;
+  gap: 3%;
+  margin: 30px 0;
+  height: clamp(100px, 16vw, 240px);
+  align-items: end;
+}
+.mock i {
+  flex: 1;
+  background: var(--accent);
+  border-radius: 9px 9px 0 0;
+}
+.mock i:nth-child(odd) {
+  opacity: 0.6;
+}
+.mock p {
+  border-top: 1px solid #ddd;
+  padding: 12px 0;
+}
+.mock p b {
+  float: right;
+}
+.mock header span {
+  font: 12px monospace;
+}
+.mock header b {
+  font-size: 19px;
+}
+.cta,
+header .pill {
+  border-radius: 10px;
+}
+.numbers {
+  opacity: 0.85;
+}
+h1 {
+  font-weight: 620;
+}

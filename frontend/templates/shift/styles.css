@@ -1,0 +1,125 @@
+body {
+  background: #161619;
+  color: white;
+}
+header {
+  border-bottom: 1px solid #444;
+}
+.brand,
+small {
+  color: var(--accent);
+}
+main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 5vw;
+  align-items: center;
+  min-height: 82svh;
+}
+.visual {
+  position: relative;
+  background: radial-gradient(#fff2 0.9px, transparent 0.9px) 0 0 /18px 18px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.visual h1 {
+  font-size: 20vw;
+  position: absolute;
+  left: 6%;
+  top: 0;
+  color: #ffffff10;
+  pointer-events: none;
+}
+.scene3d {
+  height: min(70svh, 55vw);
+}
+.scene3d figcaption {
+  left: auto;
+  right: 3%;
+  transform: none;
+  bottom: 4%;
+}
+.toggle {
+  position: absolute;
+  left: 2%;
+  bottom: 2%;
+  padding: 9px 13px;
+  border-radius: 7px;
+  background: #36363c;
+  font-size: 13px;
+}
+h2 {
+  font-size: clamp(40px, 4.6vw, 96px);
+  margin: 20px 0;
+}
+p {
+  color: #b4b3bf;
+}
+h3 {
+  display: flex;
+  justify-content: space-between;
+  font: 14px Arial;
+  margin: 26px 0 14px;
+}
+h3 span {
+  color: var(--accent);
+}
+.dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  margin-right: 7px;
+}
+.dot[aria-pressed="true"] {
+  outline: 1px solid white;
+  outline-offset: 4px;
+}
+.switch {
+  padding: 12px;
+  border-radius: 8px;
+  flex: 1;
+  color: #babac2;
+  border: 1px solid #444;
+  font-size: 14px;
+}
+.switch[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.btn {
+  margin-top: 32px;
+  border-radius: 9px;
+  justify-content: space-between;
+  background: var(--accent);
+  color: #181818;
+  width: 100%;
+}
+#kit {
+  border-top: 1px solid #444;
+  padding-top: 55px;
+}
+#kit a {
+  margin-top: 26px;
+  display: inline-block;
+  color: var(--accent);
+}
+@media (max-width: 750px) {
+  main {
+    display: block;
+  }
+  .visual {
+    margin: 20px 0;
+  }
+  .visual h1 {
+    font-size: 32vw;
+  }
+  .scene3d {
+    height: 79vw;
+  }
+  .scene3d figcaption {
+    font-size: 8px;
+  }
+  #kit {
+    margin-top: 44px;
+  }
+}
